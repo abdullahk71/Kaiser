@@ -6,6 +6,10 @@ updates:
     directory: /
     schedule:
       interval: weekly
+    # These two have to stay on the versions Tauri's own libraries use.
+    ignore:
+      - dependency-name: windows-core
+      - dependency-name: windows-sys
   - package-ecosystem: gradle
     directory: /crates/kaiser-app/gen/android
     schedule:
