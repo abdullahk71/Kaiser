@@ -1,0 +1,16 @@
+[package]
+name = "kaiser-cli"
+description = "Small command line tool for trying out kaiser-api"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[[bin]]
+name = "kaiser"
+path = "src/main.rs"
+
+[dependencies]
+clap = { version = "4.6.10", features = ["derive"] }
+kaiser-api = { path = "../kaiser-api" }
+serde_json = "1.0.157"
+tokio = { version = "1.55.0", features = ["macros", "process", "rt-multi-thread", "time"] }

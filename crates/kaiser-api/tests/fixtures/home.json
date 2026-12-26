@@ -1,0 +1,2875 @@
+{
+  "background": {
+    "musicThumbnailRenderer": {
+      "thumbnail": {
+        "thumbnails": [
+          {
+            "height": 844,
+            "url": "https://lh3.googleusercontent.com/n286hK6DfI8u9ZM4Zg4TRI5L770RsoPAEuRz6ByZXmHHMmlI2vzTdpxlzN3FpV6Z5s3L895S72UBu0c=w1500-h844-l90-rj",
+            "width": 1500
+          }
+        ]
+      },
+      "thumbnailCrop": "MUSIC_THUMBNAIL_CROP_UNSPECIFIED",
+      "thumbnailScale": "MUSIC_THUMBNAIL_SCALE_UNSPECIFIED"
+    }
+  },
+  "contents": {
+    "singleColumnBrowseResultsRenderer": {
+      "tabs": [
+        {
+          "tabRenderer": {
+            "content": {
+              "sectionListRenderer": {
+                "contents": [
+                  {
+                    "musicCarouselShelfRenderer": {
+                      "contents": [
+                        {
+                          "musicTwoRowItemRenderer": {
+                            "aspectRatio": "MUSIC_TWO_ROW_ITEM_THUMBNAIL_ASPECT_RATIO_SQUARE",
+                            "navigationEndpoint": {
+                              "browseEndpoint": {
+                                "browseEndpointContextSupportedConfigs": {
+                                  "browseEndpointContextMusicConfig": {
+                                    "pageType": "MUSIC_PAGE_TYPE_PLAYLIST"
+                                  }
+                                },
+                                "browseId": "VLRDCLAK5uy_kiDNaS5nAXxdzsqFElFKKKs0GUEFJE26w",
+                                "params": "ggMEgAKPAw%3D%3D"
+                              }
+                            },
+                            "subtitle": {
+                              "runs": [
+                                {
+                                  "text": "Alka Yagnik"
+                                },
+                                {
+                                  "text": ", "
+                                },
+                                {
+                                  "text": "Udit Narayan"
+                                },
+                                {
+                                  "text": ", "
+                                },
+                                {
+                                  "text": "Abhijeet Bhattacharya"
+                                },
+                                {
+                                  "text": ", "
+                                },
+                                {
+                                  "text": "Kavita Krishnamurthy"
+                                }
+                              ]
+                            },
+                            "thumbnailOverlay": {
+                              "musicItemThumbnailOverlayRenderer": {
+                                "background": {
+                                  "verticalGradient": {
+                                    "gradientLayerColors": [
+                                      "2147483648",
+                                      "0",
+                                      "0"
+                                    ]
+                                  }
+                                },
+                                "content": {
+                                  "musicPlayButtonRenderer": {
+                                    "activeBackgroundColor": 4278190080,
+                                    "activeScaleFactor": 1.2,
+                                    "backgroundColor": 2566914048,
+                                    "buttonSize": "MUSIC_PLAY_BUTTON_SIZE_MEDIUM",
+                                    "iconColor": 4294967295,
+                                    "iconLoadingColor": 1308622847,
+                                    "loadingIndicatorColor": 14745645,
+                                    "pauseIcon": {
+                                      "iconType": "PAUSE"
+                                    },
+                                    "playIcon": {
+                                      "iconType": "PLAY_ARROW"
+                                    },
+                                    "playNavigationEndpoint": {
+                                      "watchPlaylistEndpoint": {
+                                        "params": "wAEB",
+                                        "playlistId": "RDCLAK5uy_kiDNaS5nAXxdzsqFElFKKKs0GUEFJE26w"
+                                      }
+                                    },
+                                    "playingIcon": {
+                                      "iconType": "VOLUME_UP"
+                                    },
+                                    "rippleTarget": "MUSIC_PLAY_BUTTON_RIPPLE_TARGET_SELF"
+                                  }
+                                },
+                                "contentPosition": "MUSIC_ITEM_THUMBNAIL_OVERLAY_CONTENT_POSITION_BOTTOM_RIGHT",
+                                "displayStyle": "MUSIC_ITEM_THUMBNAIL_OVERLAY_DISPLAY_STYLE_HOVER"
+                              }
+                            },
+                            "thumbnailRenderer": {
+                              "musicThumbnailRenderer": {
+                                "thumbnail": {
+                                  "thumbnails": [
+                                    {
+                                      "height": 226,
+                                      "url": "https://yt3.googleusercontent.com/1Ao6ijeePyojWqvvmMC_7pIr1sooCD3TXNnOV6-uqcqUeHMWhBf_ZDTc7lAazRu1G82OVaYgrM2MNvY=w226-h226-l90-rj",
+                                      "width": 226
+                                    },
+                                    {
+                                      "height": 544,
+                                      "url": "https://yt3.googleusercontent.com/1Ao6ijeePyojWqvvmMC_7pIr1sooCD3TXNnOV6-uqcqUeHMWhBf_ZDTc7lAazRu1G82OVaYgrM2MNvY=w544-h544-l90-rj",
+                                      "width": 544
+                                    }
+                                  ]
+                                },
+                                "thumbnailCrop": "MUSIC_THUMBNAIL_CROP_UNSPECIFIED",
+                                "thumbnailScale": "MUSIC_THUMBNAIL_SCALE_ASPECT_FILL"
+                              }
+                            },
+                            "title": {
+                              "runs": [
+                                {
+                                  "navigationEndpoint": {
+                                    "browseEndpoint": {
+                                      "browseEndpointContextSupportedConfigs": {
+                                        "browseEndpointContextMusicConfig": {
+                                          "pageType": "MUSIC_PAGE_TYPE_PLAYLIST"
+                                        }
+                                      },
+                                      "browseId": "VLRDCLAK5uy_kiDNaS5nAXxdzsqFElFKKKs0GUEFJE26w",
+                                      "params": "ggMEgAKPAw%3D%3D"
+                                    }
+                                  },
+                                  "text": "90s Bollywood Dance"
+                                }
+                              ]
+                            }
+                          }
+                        },
+                        {
+                          "musicTwoRowItemRenderer": {
+                            "aspectRatio": "MUSIC_TWO_ROW_ITEM_THUMBNAIL_ASPECT_RATIO_SQUARE",
+                            "navigationEndpoint": {
+                              "browseEndpoint": {
+                                "browseEndpointContextSupportedConfigs": {
+                                  "browseEndpointContextMusicConfig": {
+                                    "pageType": "MUSIC_PAGE_TYPE_PLAYLIST"
+                                  }
+                                },
+                                "browseId": "VLRDCLAK5uy_kWKAcJROkxDk9mOVmfDSv9cycK_-Ci2yA",
+                                "params": "ggMEgAKPAw%3D%3D"
+                              }
+                            },
+                            "subtitle": {
+                              "runs": [
+                                {
+                                  "text": "Alka Yagnik"
+                                },
+                                {
+                                  "text": ", "
+                                },
+                                {
+                                  "text": "Pritam"
+                                },
+                                {
+                                  "text": ", "
+                                },
+                                {
+                                  "text": "Udit Narayan"
+                                },
+                                {
+                                  "text": ", "
+                                },
+                                {
+                                  "text": "Shreya Ghoshal"
+                                }
+                              ]
+                            },
+                            "thumbnailOverlay": {
+                              "musicItemThumbnailOverlayRenderer": {
+                                "background": {
+                                  "verticalGradient": {
+                                    "gradientLayerColors": [
+                                      "2147483648",
+                                      "0",
+                                      "0"
+                                    ]
+                                  }
+                                },
+                                "content": {
+                                  "musicPlayButtonRenderer": {
+                                    "activeBackgroundColor": 4278190080,
+                                    "activeScaleFactor": 1.2,
+                                    "backgroundColor": 2566914048,
+                                    "buttonSize": "MUSIC_PLAY_BUTTON_SIZE_MEDIUM",
+                                    "iconColor": 4294967295,
+                                    "iconLoadingColor": 1308622847,
+                                    "loadingIndicatorColor": 14745645,
+                                    "pauseIcon": {
+                                      "iconType": "PAUSE"
+                                    },
+                                    "playIcon": {
+                                      "iconType": "PLAY_ARROW"
+                                    },
+                                    "playNavigationEndpoint": {
+                                      "watchPlaylistEndpoint": {
+                                        "params": "wAEB",
+                                        "playlistId": "RDCLAK5uy_kWKAcJROkxDk9mOVmfDSv9cycK_-Ci2yA"
+                                      }
+                                    },
+                                    "playingIcon": {
+                                      "iconType": "VOLUME_UP"
+                                    },
+                                    "rippleTarget": "MUSIC_PLAY_BUTTON_RIPPLE_TARGET_SELF"
+                                  }
+                                },
+                                "contentPosition": "MUSIC_ITEM_THUMBNAIL_OVERLAY_CONTENT_POSITION_BOTTOM_RIGHT",
+                                "displayStyle": "MUSIC_ITEM_THUMBNAIL_OVERLAY_DISPLAY_STYLE_HOVER"
+                              }
+                            },
+                            "thumbnailRenderer": {
+                              "musicThumbnailRenderer": {
+                                "thumbnail": {
+                                  "thumbnails": [
+                                    {
+                                      "height": 226,
+                                      "url": "https://yt3.googleusercontent.com/nMAW4OkV_cPtnnfXNjs0ORDsODpA3UFgecGs0VhLqj7oiPHyNf7jZxKX4yFwsGajm9vS8UWmy0yZSys6=w226-h226-l90-rj",
+                                      "width": 226
+                                    },
+                                    {
+                                      "height": 544,
+                                      "url": "https://yt3.googleusercontent.com/nMAW4OkV_cPtnnfXNjs0ORDsODpA3UFgecGs0VhLqj7oiPHyNf7jZxKX4yFwsGajm9vS8UWmy0yZSys6=w544-h544-l90-rj",
+                                      "width": 544
+                                    }
+                                  ]
+                                },
+                                "thumbnailCrop": "MUSIC_THUMBNAIL_CROP_UNSPECIFIED",
+                                "thumbnailScale": "MUSIC_THUMBNAIL_SCALE_ASPECT_FILL"
+                              }
+                            },
+                            "title": {
+                              "runs": [
+                                {
+                                  "navigationEndpoint": {
+                                    "browseEndpoint": {
+                                      "browseEndpointContextSupportedConfigs": {
+                                        "browseEndpointContextMusicConfig": {
+                                          "pageType": "MUSIC_PAGE_TYPE_PLAYLIST"
+                                        }
+                                      },
+                                      "browseId": "VLRDCLAK5uy_kWKAcJROkxDk9mOVmfDSv9cycK_-Ci2yA",
+                                      "params": "ggMEgAKPAw%3D%3D"
+                                    }
+                                  },
+                                  "text": "00s Bollywood Romance"
+                                }
+                              ]
+                            }
+                          }
+                        },
+                        {
+                          "musicTwoRowItemRenderer": {
+                            "aspectRatio": "MUSIC_TWO_ROW_ITEM_THUMBNAIL_ASPECT_RATIO_SQUARE",
+                            "navigationEndpoint": {
+                              "browseEndpoint": {
+                                "browseEndpointContextSupportedConfigs": {
+                                  "browseEndpointContextMusicConfig": {
+                                    "pageType": "MUSIC_PAGE_TYPE_PLAYLIST"
+                                  }
+                                },
+                                "browseId": "VLRDCLAK5uy_kkmYQJUx6MqEE1Uj3Y0UhBxzwOfAWpHm0",
+                                "params": "ggMEgAKPAw%3D%3D"
+                              }
+                            },
+                            "subtitle": {
+                              "runs": [
+                                {
+                                  "text": "Neha Kakkar"
+                                },
+                                {
+                                  "text": ", "
+                                },
+                                {
+                                  "text": "Vishal-Shekhar"
+                                },
+                                {
+                                  "text": ", "
+                                },
+                                {
+                                  "text": "Badshah"
+                                },
+                                {
+                                  "text": ", "
+                                },
+                                {
+                                  "text": "Pritam"
+                                }
+                              ]
+                            },
+                            "thumbnailOverlay": {
+                              "musicItemThumbnailOverlayRenderer": {
+                                "background": {
+                                  "verticalGradient": {
+                                    "gradientLayerColors": [
+                                      "2147483648",
+                                      "0",
+                                      "0"
+                                    ]
+                                  }
+                                },
+                                "content": {
+                                  "musicPlayButtonRenderer": {
+                                    "activeBackgroundColor": 4278190080,
+                                    "activeScaleFactor": 1.2,
+                                    "backgroundColor": 2566914048,
+                                    "buttonSize": "MUSIC_PLAY_BUTTON_SIZE_MEDIUM",
+                                    "iconColor": 4294967295,
+                                    "iconLoadingColor": 1308622847,
+                                    "loadingIndicatorColor": 14745645,
+                                    "pauseIcon": {
+                                      "iconType": "PAUSE"
+                                    },
+                                    "playIcon": {
+                                      "iconType": "PLAY_ARROW"
+                                    },
+                                    "playNavigationEndpoint": {
+                                      "watchPlaylistEndpoint": {
+                                        "params": "wAEB",
+                                        "playlistId": "RDCLAK5uy_kkmYQJUx6MqEE1Uj3Y0UhBxzwOfAWpHm0"
+                                      }
+                                    },
+                                    "playingIcon": {
+                                      "iconType": "VOLUME_UP"
+                                    },
+                                    "rippleTarget": "MUSIC_PLAY_BUTTON_RIPPLE_TARGET_SELF"
+                                  }
+                                },
+                                "contentPosition": "MUSIC_ITEM_THUMBNAIL_OVERLAY_CONTENT_POSITION_BOTTOM_RIGHT",
+                                "displayStyle": "MUSIC_ITEM_THUMBNAIL_OVERLAY_DISPLAY_STYLE_HOVER"
+                              }
+                            },
+                            "thumbnailRenderer": {
+                              "musicThumbnailRenderer": {
+                                "thumbnail": {
+                                  "thumbnails": [
+                                    {
+                                      "height": 226,
+                                      "url": "https://yt3.googleusercontent.com/8x13gPtq9KGrTmaHI5tL8ypuYlZWhwOsZDxgc3MWWeqPXpzb8esdXP7Gg73XiG49fYPsxRNSPkjXH-4=w226-h226-l90-rj",
+                                      "width": 226
+                                    },
+                                    {
+                                      "height": 544,
+                                      "url": "https://yt3.googleusercontent.com/8x13gPtq9KGrTmaHI5tL8ypuYlZWhwOsZDxgc3MWWeqPXpzb8esdXP7Gg73XiG49fYPsxRNSPkjXH-4=w544-h544-l90-rj",
+                                      "width": 544
+                                    }
+                                  ]
+                                },
+                                "thumbnailCrop": "MUSIC_THUMBNAIL_CROP_UNSPECIFIED",
+                                "thumbnailScale": "MUSIC_THUMBNAIL_SCALE_ASPECT_FILL"
+                              }
+                            },
+                            "title": {
+                              "runs": [
+                                {
+                                  "navigationEndpoint": {
+                                    "browseEndpoint": {
+                                      "browseEndpointContextSupportedConfigs": {
+                                        "browseEndpointContextMusicConfig": {
+                                          "pageType": "MUSIC_PAGE_TYPE_PLAYLIST"
+                                        }
+                                      },
+                                      "browseId": "VLRDCLAK5uy_kkmYQJUx6MqEE1Uj3Y0UhBxzwOfAWpHm0",
+                                      "params": "ggMEgAKPAw%3D%3D"
+                                    }
+                                  },
+                                  "text": "10s Bollywood Dance"
+                                }
+                              ]
+                            }
+                          }
+                        },
+                        {
+                          "musicTwoRowItemRenderer": {
+                            "aspectRatio": "MUSIC_TWO_ROW_ITEM_THUMBNAIL_ASPECT_RATIO_SQUARE",
+                            "navigationEndpoint": {
+                              "browseEndpoint": {
+                                "browseEndpointContextSupportedConfigs": {
+                                  "browseEndpointContextMusicConfig": {
+                                    "pageType": "MUSIC_PAGE_TYPE_PLAYLIST"
+                                  }
+                                },
+                                "browseId": "VLRDCLAK5uy_nWw3L1vcgAaz_YeU70VZkhHeomK4IBUBo",
+                                "params": "ggMEgAKPAw%3D%3D"
+                              }
+                            },
+                            "subtitle": {
+                              "runs": [
+                                {
+                                  "text": "Sunidhi Chauhan"
+                                },
+                                {
+                                  "text": ", "
+                                },
+                                {
+                                  "text": "Sonu Nigam"
+                                },
+                                {
+                                  "text": ", "
+                                },
+                                {
+                                  "text": "Pritam"
+                                },
+                                {
+                                  "text": ", "
+                                },
+                                {
+                                  "text": "Vishal-Shekhar"
+                                }
+                              ]
+                            },
+                            "thumbnailOverlay": {
+                              "musicItemThumbnailOverlayRenderer": {
+                                "background": {
+                                  "verticalGradient": {
+                                    "gradientLayerColors": [
+                                      "2147483648",
+                                      "0",
+                                      "0"
+                                    ]
+                                  }
+                                },
+                                "content": {
+                                  "musicPlayButtonRenderer": {
+                                    "activeBackgroundColor": 4278190080,
+                                    "activeScaleFactor": 1.2,
+                                    "backgroundColor": 2566914048,
+                                    "buttonSize": "MUSIC_PLAY_BUTTON_SIZE_MEDIUM",
+                                    "iconColor": 4294967295,
+                                    "iconLoadingColor": 1308622847,
+                                    "loadingIndicatorColor": 14745645,
+                                    "pauseIcon": {
+                                      "iconType": "PAUSE"
+                                    },
+                                    "playIcon": {
+                                      "iconType": "PLAY_ARROW"
+                                    },
+                                    "playNavigationEndpoint": {
+                                      "watchPlaylistEndpoint": {
+                                        "params": "wAEB",
+                                        "playlistId": "RDCLAK5uy_nWw3L1vcgAaz_YeU70VZkhHeomK4IBUBo"
+                                      }
+                                    },
+                                    "playingIcon": {
+                                      "iconType": "VOLUME_UP"
+                                    },
+                                    "rippleTarget": "MUSIC_PLAY_BUTTON_RIPPLE_TARGET_SELF"
+                                  }
+                                },
+                                "contentPosition": "MUSIC_ITEM_THUMBNAIL_OVERLAY_CONTENT_POSITION_BOTTOM_RIGHT",
+                                "displayStyle": "MUSIC_ITEM_THUMBNAIL_OVERLAY_DISPLAY_STYLE_HOVER"
+                              }
+                            },
+                            "thumbnailRenderer": {
+                              "musicThumbnailRenderer": {
+                                "thumbnail": {
+                                  "thumbnails": [
+                                    {
+                                      "height": 226,
+                                      "url": "https://yt3.googleusercontent.com/coYUhQ7zOo1WUuq0lt0EO0mJfkw03YERXtl-BMkCET0up1-bzjdY8ICY5gMmKykTSddwwe0YT876Fzc=w226-h226-l90-rj",
+                                      "width": 226
+                                    },
+                                    {
+                                      "height": 544,
+                                      "url": "https://yt3.googleusercontent.com/coYUhQ7zOo1WUuq0lt0EO0mJfkw03YERXtl-BMkCET0up1-bzjdY8ICY5gMmKykTSddwwe0YT876Fzc=w544-h544-l90-rj",
+                                      "width": 544
+                                    }
+                                  ]
+                                },
+                                "thumbnailCrop": "MUSIC_THUMBNAIL_CROP_UNSPECIFIED",
+                                "thumbnailScale": "MUSIC_THUMBNAIL_SCALE_ASPECT_FILL"
+                              }
+                            },
+                            "title": {
+                              "runs": [
+                                {
+                                  "navigationEndpoint": {
+                                    "browseEndpoint": {
+                                      "browseEndpointContextSupportedConfigs": {
+                                        "browseEndpointContextMusicConfig": {
+                                          "pageType": "MUSIC_PAGE_TYPE_PLAYLIST"
+                                        }
+                                      },
+                                      "browseId": "VLRDCLAK5uy_nWw3L1vcgAaz_YeU70VZkhHeomK4IBUBo",
+                                      "params": "ggMEgAKPAw%3D%3D"
+                                    }
+                                  },
+                                  "text": "00s Bollywood Dance"
+                                }
+                              ]
+                            }
+                          }
+                        },
+                        {
+                          "musicTwoRowItemRenderer": {
+                            "aspectRatio": "MUSIC_TWO_ROW_ITEM_THUMBNAIL_ASPECT_RATIO_SQUARE",
+                            "navigationEndpoint": {
+                              "browseEndpoint": {
+                                "browseEndpointContextSupportedConfigs": {
+                                  "browseEndpointContextMusicConfig": {
+                                    "pageType": "MUSIC_PAGE_TYPE_PLAYLIST"
+                                  }
+                                },
+                                "browseId": "VLRDCLAK5uy_kuo_NioExeUmw07dFf8BzQ64DFFTlgE7Q",
+                                "params": "ggMEgAKPAw%3D%3D"
+                              }
+                            },
+                            "subtitle": {
+                              "runs": [
+                                {
+                                  "text": "Cheema Y"
+                                },
+                                {
+                                  "text": ", "
+                                },
+                                {
+                                  "text": "Gur Sidhu"
+                                },
+                                {
+                                  "text": ", "
+                                },
+                                {
+                                  "text": "Mxrci"
+                                },
+                                {
+                                  "text": ", "
+                                },
+                                {
+                                  "text": "Karan Aujla"
+                                }
+                              ]
+                            },
+                            "thumbnailOverlay": {
+                              "musicItemThumbnailOverlayRenderer": {
+                                "background": {
+                                  "verticalGradient": {
+                                    "gradientLayerColors": [
+                                      "2147483648",
+                                      "0",
+                                      "0"
+                                    ]
+                                  }
+                                },
+                                "content": {
+                                  "musicPlayButtonRenderer": {
+                                    "activeBackgroundColor": 4278190080,
+                                    "activeScaleFactor": 1.2,
+                                    "backgroundColor": 2566914048,
+                                    "buttonSize": "MUSIC_PLAY_BUTTON_SIZE_MEDIUM",
+                                    "iconColor": 4294967295,
+                                    "iconLoadingColor": 1308622847,
+                                    "loadingIndicatorColor": 14745645,
+                                    "pauseIcon": {
+                                      "iconType": "PAUSE"
+                                    },
+                                    "playIcon": {
+                                      "iconType": "PLAY_ARROW"
+                                    },
+                                    "playNavigationEndpoint": {
+                                      "watchPlaylistEndpoint": {
+                                        "params": "wAEB",
+                                        "playlistId": "RDCLAK5uy_kuo_NioExeUmw07dFf8BzQ64DFFTlgE7Q"
+                                      }
+                                    },
+                                    "playingIcon": {
+                                      "iconType": "VOLUME_UP"
+                                    },
+                                    "rippleTarget": "MUSIC_PLAY_BUTTON_RIPPLE_TARGET_SELF"
+                                  }
+                                },
+                                "contentPosition": "MUSIC_ITEM_THUMBNAIL_OVERLAY_CONTENT_POSITION_BOTTOM_RIGHT",
+                                "displayStyle": "MUSIC_ITEM_THUMBNAIL_OVERLAY_DISPLAY_STYLE_HOVER"
+                              }
+                            },
+                            "thumbnailRenderer": {
+                              "musicThumbnailRenderer": {
+                                "thumbnail": {
+                                  "thumbnails": [
+                                    {
+                                      "height": 226,
+                                      "url": "https://yt3.googleusercontent.com/V51JG9evYtUhtxCrZcUYFZNDUM8MpN2UuApBAU2edKPMVCnXwQ-TD5D9wqBE9TV_I7lhOtsS0CXsBmwu=w226-h226-l90-rj",
+                                      "width": 226
+                                    },
+                                    {
+                                      "height": 544,
+                                      "url": "https://yt3.googleusercontent.com/V51JG9evYtUhtxCrZcUYFZNDUM8MpN2UuApBAU2edKPMVCnXwQ-TD5D9wqBE9TV_I7lhOtsS0CXsBmwu=w544-h544-l90-rj",
+                                      "width": 544
+                                    }
+                                  ]
+                                },
+                                "thumbnailCrop": "MUSIC_THUMBNAIL_CROP_UNSPECIFIED",
+                                "thumbnailScale": "MUSIC_THUMBNAIL_SCALE_ASPECT_FILL"
+                              }
+                            },
+                            "title": {
+                              "runs": [
+                                {
+                                  "navigationEndpoint": {
+                                    "browseEndpoint": {
+                                      "browseEndpointContextSupportedConfigs": {
+                                        "browseEndpointContextMusicConfig": {
+                                          "pageType": "MUSIC_PAGE_TYPE_PLAYLIST"
+                                        }
+                                      },
+                                      "browseId": "VLRDCLAK5uy_kuo_NioExeUmw07dFf8BzQ64DFFTlgE7Q",
+                                      "params": "ggMEgAKPAw%3D%3D"
+                                    }
+                                  },
+                                  "text": "Punjab Fire"
+                                }
+                              ]
+                            }
+                          }
+                        },
+                        {
+                          "musicTwoRowItemRenderer": {
+                            "aspectRatio": "MUSIC_TWO_ROW_ITEM_THUMBNAIL_ASPECT_RATIO_SQUARE",
+                            "navigationEndpoint": {
+                              "browseEndpoint": {
+                                "browseEndpointContextSupportedConfigs": {
+                                  "browseEndpointContextMusicConfig": {
+                                    "pageType": "MUSIC_PAGE_TYPE_PLAYLIST"
+                                  }
+                                },
+                                "browseId": "VLRDCLAK5uy_l_Bj8rMsjkhFMMs-eLrA17_zjr9r6g_Eg",
+                                "params": "ggMEgAKPAw%3D%3D"
+                              }
+                            },
+                            "subtitle": {
+                              "runs": [
+                                {
+                                  "text": "Badshah"
+                                },
+                                {
+                                  "text": ", "
+                                },
+                                {
+                                  "text": "Shashwat Sachdev"
+                                },
+                                {
+                                  "text": ", "
+                                },
+                                {
+                                  "text": "Tanishk Bagchi"
+                                },
+                                {
+                                  "text": ", "
+                                },
+                                {
+                                  "text": "Amitabh Bhattacharya"
+                                }
+                              ]
+                            },
+                            "thumbnailOverlay": {
+                              "musicItemThumbnailOverlayRenderer": {
+                                "background": {
+                                  "verticalGradient": {
+                                    "gradientLayerColors": [
+                                      "2147483648",
+                                      "0",
+                                      "0"
+                                    ]
+                                  }
+                                },
+                                "content": {
+                                  "musicPlayButtonRenderer": {
+                                    "activeBackgroundColor": 4278190080,
+                                    "activeScaleFactor": 1.2,
+                                    "backgroundColor": 2566914048,
+                                    "buttonSize": "MUSIC_PLAY_BUTTON_SIZE_MEDIUM",
+                                    "iconColor": 4294967295,
+                                    "iconLoadingColor": 1308622847,
+                                    "loadingIndicatorColor": 14745645,
+                                    "pauseIcon": {
+                                      "iconType": "PAUSE"
+                                    },
+                                    "playIcon": {
+                                      "iconType": "PLAY_ARROW"
+                                    },
+                                    "playNavigationEndpoint": {
+                                      "watchPlaylistEndpoint": {
+                                        "params": "wAEB",
+                                        "playlistId": "RDCLAK5uy_l_Bj8rMsjkhFMMs-eLrA17_zjr9r6g_Eg"
+                                      }
+                                    },
+                                    "playingIcon": {
+                                      "iconType": "VOLUME_UP"
+                                    },
+                                    "rippleTarget": "MUSIC_PLAY_BUTTON_RIPPLE_TARGET_SELF"
+                                  }
+                                },
+                                "contentPosition": "MUSIC_ITEM_THUMBNAIL_OVERLAY_CONTENT_POSITION_BOTTOM_RIGHT",
+                                "displayStyle": "MUSIC_ITEM_THUMBNAIL_OVERLAY_DISPLAY_STYLE_HOVER"
+                              }
+                            },
+                            "thumbnailRenderer": {
+                              "musicThumbnailRenderer": {
+                                "thumbnail": {
+                                  "thumbnails": [
+                                    {
+                                      "height": 226,
+                                      "url": "https://yt3.googleusercontent.com/DavGBlIWgxysQZPC0uyXxMTlUjfNaCLcG_Os5XCTYpTx8XqYti__gYTgHasMxUKxkC2aumUvEBaArg=w226-h226-l90-rj",
+                                      "width": 226
+                                    },
+                                    {
+                                      "height": 544,
+                                      "url": "https://yt3.googleusercontent.com/DavGBlIWgxysQZPC0uyXxMTlUjfNaCLcG_Os5XCTYpTx8XqYti__gYTgHasMxUKxkC2aumUvEBaArg=w544-h544-l90-rj",
+                                      "width": 544
+                                    }
+                                  ]
+                                },
+                                "thumbnailCrop": "MUSIC_THUMBNAIL_CROP_UNSPECIFIED",
+                                "thumbnailScale": "MUSIC_THUMBNAIL_SCALE_ASPECT_FILL"
+                              }
+                            },
+                            "title": {
+                              "runs": [
+                                {
+                                  "navigationEndpoint": {
+                                    "browseEndpoint": {
+                                      "browseEndpointContextSupportedConfigs": {
+                                        "browseEndpointContextMusicConfig": {
+                                          "pageType": "MUSIC_PAGE_TYPE_PLAYLIST"
+                                        }
+                                      },
+                                      "browseId": "VLRDCLAK5uy_l_Bj8rMsjkhFMMs-eLrA17_zjr9r6g_Eg",
+                                      "params": "ggMEgAKPAw%3D%3D"
+                                    }
+                                  },
+                                  "text": "Bollywood Party"
+                                }
+                              ]
+                            }
+                          }
+                        },
+                        {
+                          "musicTwoRowItemRenderer": {
+                            "aspectRatio": "MUSIC_TWO_ROW_ITEM_THUMBNAIL_ASPECT_RATIO_SQUARE",
+                            "navigationEndpoint": {
+                              "browseEndpoint": {
+                                "browseEndpointContextSupportedConfigs": {
+                                  "browseEndpointContextMusicConfig": {
+                                    "pageType": "MUSIC_PAGE_TYPE_PLAYLIST"
+                                  }
+                                },
+                                "browseId": "VLRDCLAK5uy_n9Fbdw7e6ap-98_A-8JYBmPv64v-Uaq1g",
+                                "params": "ggMEgAKPAw%3D%3D"
+                              }
+                            },
+                            "subtitle": {
+                              "runs": [
+                                {
+                                  "text": "Arijit Singh"
+                                },
+                                {
+                                  "text": ", "
+                                },
+                                {
+                                  "text": "Shashwat Sachdev"
+                                },
+                                {
+                                  "text": ", "
+                                },
+                                {
+                                  "text": "A. R. Rahman"
+                                },
+                                {
+                                  "text": ", "
+                                },
+                                {
+                                  "text": "Irshad Kamil"
+                                }
+                              ]
+                            },
+                            "thumbnailOverlay": {
+                              "musicItemThumbnailOverlayRenderer": {
+                                "background": {
+                                  "verticalGradient": {
+                                    "gradientLayerColors": [
+                                      "2147483648",
+                                      "0",
+                                      "0"
+                                    ]
+                                  }
+                                },
+                                "content": {
+                                  "musicPlayButtonRenderer": {
+                                    "activeBackgroundColor": 4278190080,
+                                    "activeScaleFactor": 1.2,
+                                    "backgroundColor": 2566914048,
+                                    "buttonSize": "MUSIC_PLAY_BUTTON_SIZE_MEDIUM",
+                                    "iconColor": 4294967295,
+                                    "iconLoadingColor": 1308622847,
+                                    "loadingIndicatorColor": 14745645,
+                                    "pauseIcon": {
+                                      "iconType": "PAUSE"
+                                    },
+                                    "playIcon": {
+                                      "iconType": "PLAY_ARROW"
+                                    },
+                                    "playNavigationEndpoint": {
+                                      "watchPlaylistEndpoint": {
+                                        "params": "wAEB",
+                                        "playlistId": "RDCLAK5uy_n9Fbdw7e6ap-98_A-8JYBmPv64v-Uaq1g"
+                                      }
+                                    },
+                                    "playingIcon": {
+                                      "iconType": "VOLUME_UP"
+                                    },
+                                    "rippleTarget": "MUSIC_PLAY_BUTTON_RIPPLE_TARGET_SELF"
+                                  }
+                                },
+                                "contentPosition": "MUSIC_ITEM_THUMBNAIL_OVERLAY_CONTENT_POSITION_BOTTOM_RIGHT",
+                                "displayStyle": "MUSIC_ITEM_THUMBNAIL_OVERLAY_DISPLAY_STYLE_HOVER"
+                              }
+                            },
+                            "thumbnailRenderer": {
+                              "musicThumbnailRenderer": {
+                                "thumbnail": {
+                                  "thumbnails": [
+                                    {
+                                      "height": 226,
+                                      "url": "https://yt3.googleusercontent.com/V_mrngZ0GOr7zakBTO176DlpDU4aZbDTOs_u3EPnzWtC2LY4KbPNhto7dPR68yVRyzGd_lEvILUXwJqJ=w226-h226-l90-rj",
+                                      "width": 226
+                                    },
+                                    {
+                                      "height": 544,
+                                      "url": "https://yt3.googleusercontent.com/V_mrngZ0GOr7zakBTO176DlpDU4aZbDTOs_u3EPnzWtC2LY4KbPNhto7dPR68yVRyzGd_lEvILUXwJqJ=w544-h544-l90-rj",
+                                      "width": 544
+                                    }
+                                  ]
+                                },
+                                "thumbnailCrop": "MUSIC_THUMBNAIL_CROP_UNSPECIFIED",
+                                "thumbnailScale": "MUSIC_THUMBNAIL_SCALE_ASPECT_FILL"
+                              }
+                            },
+                            "title": {
+                              "runs": [
+                                {
+                                  "navigationEndpoint": {
+                                    "browseEndpoint": {
+                                      "browseEndpointContextSupportedConfigs": {
+                                        "browseEndpointContextMusicConfig": {
+                                          "pageType": "MUSIC_PAGE_TYPE_PLAYLIST"
+                                        }
+                                      },
+                                      "browseId": "VLRDCLAK5uy_n9Fbdw7e6ap-98_A-8JYBmPv64v-Uaq1g",
+                                      "params": "ggMEgAKPAw%3D%3D"
+                                    }
+                                  },
+                                  "text": "Bollywood Hitlist"
+                                }
+                              ]
+                            }
+                          }
+                        },
+                        {
+                          "musicTwoRowItemRenderer": {
+                            "aspectRatio": "MUSIC_TWO_ROW_ITEM_THUMBNAIL_ASPECT_RATIO_SQUARE",
+                            "navigationEndpoint": {
+                              "browseEndpoint": {
+                                "browseEndpointContextSupportedConfigs": {
+                                  "browseEndpointContextMusicConfig": {
+                                    "pageType": "MUSIC_PAGE_TYPE_PLAYLIST"
+                                  }
+                                },
+                                "browseId": "VLRDCLAK5uy_nlOMew8qv8HGXb9HbshuU1OgH3aL_JMKA",
+                                "params": "ggMEgAKPAw%3D%3D"
+                              }
+                            },
+                            "subtitle": {
+                              "runs": [
+                                {
+                                  "text": "Karan Aujla"
+                                },
+                                {
+                                  "text": ", "
+                                },
+                                {
+                                  "text": "Shubh"
+                                },
+                                {
+                                  "text": ", "
+                                },
+                                {
+                                  "text": "Diljit"
+                                },
+                                {
+                                  "text": ", "
+                                },
+                                {
+                                  "text": "Guru Randhawa"
+                                }
+                              ]
+                            },
+                            "thumbnailOverlay": {
+                              "musicItemThumbnailOverlayRenderer": {
+                                "background": {
+                                  "verticalGradient": {
+                                    "gradientLayerColors": [
+                                      "2147483648",
+                                      "0",
+                                      "0"
+                                    ]
+                                  }
+                                },
+                                "content": {
+                                  "musicPlayButtonRenderer": {
+                                    "activeBackgroundColor": 4278190080,
+                                    "activeScaleFactor": 1.2,
+                                    "backgroundColor": 2566914048,
+                                    "buttonSize": "MUSIC_PLAY_BUTTON_SIZE_MEDIUM",
+                                    "iconColor": 4294967295,
+                                    "iconLoadingColor": 1308622847,
+                                    "loadingIndicatorColor": 14745645,
+                                    "pauseIcon": {
+                                      "iconType": "PAUSE"
+                                    },
+                                    "playIcon": {
+                                      "iconType": "PLAY_ARROW"
+                                    },
+                                    "playNavigationEndpoint": {
+                                      "watchPlaylistEndpoint": {
+                                        "params": "wAEB",
+                                        "playlistId": "RDCLAK5uy_nlOMew8qv8HGXb9HbshuU1OgH3aL_JMKA"
+                                      }
+                                    },
+                                    "playingIcon": {
+                                      "iconType": "VOLUME_UP"
+                                    },
+                                    "rippleTarget": "MUSIC_PLAY_BUTTON_RIPPLE_TARGET_SELF"
+                                  }
+                                },
+                                "contentPosition": "MUSIC_ITEM_THUMBNAIL_OVERLAY_CONTENT_POSITION_BOTTOM_RIGHT",
+                                "displayStyle": "MUSIC_ITEM_THUMBNAIL_OVERLAY_DISPLAY_STYLE_HOVER"
+                              }
+                            },
+                            "thumbnailRenderer": {
+                              "musicThumbnailRenderer": {
+                                "thumbnail": {
+                                  "thumbnails": [
+                                    {
+                                      "height": 226,
+                                      "url": "https://yt3.googleusercontent.com/RsE9HY8VfYNjoLKkrFW7mdXp7ESexi8pI93-oEJ1RP7-is-BpNEJoDe3fqkA1gTiH7ZtCZkmdcdVv4k=w226-h226-l90-rj",
+                                      "width": 226
+                                    },
+                                    {
+                                      "height": 544,
+                                      "url": "https://yt3.googleusercontent.com/RsE9HY8VfYNjoLKkrFW7mdXp7ESexi8pI93-oEJ1RP7-is-BpNEJoDe3fqkA1gTiH7ZtCZkmdcdVv4k=w544-h544-l90-rj",
+                                      "width": 544
+                                    }
+                                  ]
+                                },
+                                "thumbnailCrop": "MUSIC_THUMBNAIL_CROP_UNSPECIFIED",
+                                "thumbnailScale": "MUSIC_THUMBNAIL_SCALE_ASPECT_FILL"
+                              }
+                            },
+                            "title": {
+                              "runs": [
+                                {
+                                  "navigationEndpoint": {
+                                    "browseEndpoint": {
+                                      "browseEndpointContextSupportedConfigs": {
+                                        "browseEndpointContextMusicConfig": {
+                                          "pageType": "MUSIC_PAGE_TYPE_PLAYLIST"
+                                        }
+                                      },
+                                      "browseId": "VLRDCLAK5uy_nlOMew8qv8HGXb9HbshuU1OgH3aL_JMKA",
+                                      "params": "ggMEgAKPAw%3D%3D"
+                                    }
+                                  },
+                                  "text": "Punjabi Party"
+                                }
+                              ]
+                            }
+                          }
+                        },
+                        {
+                          "musicTwoRowItemRenderer": {
+                            "aspectRatio": "MUSIC_TWO_ROW_ITEM_THUMBNAIL_ASPECT_RATIO_SQUARE",
+                            "navigationEndpoint": {
+                              "browseEndpoint": {
+                                "browseEndpointContextSupportedConfigs": {
+                                  "browseEndpointContextMusicConfig": {
+                                    "pageType": "MUSIC_PAGE_TYPE_PLAYLIST"
+                                  }
+                                },
+                                "browseId": "VLRDCLAK5uy_lxyYFz9HM1dHqshLRZTm2Vnyh6BMOgn6g",
+                                "params": "ggMEgAKPAw%3D%3D"
+                              }
+                            },
+                            "subtitle": {
+                              "runs": [
+                                {
+                                  "text": "Karan Aujla"
+                                },
+                                {
+                                  "text": ", "
+                                },
+                                {
+                                  "text": "Shubh"
+                                },
+                                {
+                                  "text": ", "
+                                },
+                                {
+                                  "text": "Gur Sidhu"
+                                },
+                                {
+                                  "text": ", "
+                                },
+                                {
+                                  "text": "Cheema Y"
+                                }
+                              ]
+                            },
+                            "thumbnailOverlay": {
+                              "musicItemThumbnailOverlayRenderer": {
+                                "background": {
+                                  "verticalGradient": {
+                                    "gradientLayerColors": [
+                                      "2147483648",
+                                      "0",
+                                      "0"
+                                    ]
+                                  }
+                                },
+                                "content": {
+                                  "musicPlayButtonRenderer": {
+                                    "activeBackgroundColor": 4278190080,
+                                    "activeScaleFactor": 1.2,
+                                    "backgroundColor": 2566914048,
+                                    "buttonSize": "MUSIC_PLAY_BUTTON_SIZE_MEDIUM",
+                                    "iconColor": 4294967295,
+                                    "iconLoadingColor": 1308622847,
+                                    "loadingIndicatorColor": 14745645,
+                                    "pauseIcon": {
+                                      "iconType": "PAUSE"
+                                    },
+                                    "playIcon": {
+                                      "iconType": "PLAY_ARROW"
+                                    },
+                                    "playNavigationEndpoint": {
+                                      "watchPlaylistEndpoint": {
+                                        "params": "wAEB",
+                                        "playlistId": "RDCLAK5uy_lxyYFz9HM1dHqshLRZTm2Vnyh6BMOgn6g"
+                                      }
+                                    },
+                                    "playingIcon": {
+                                      "iconType": "VOLUME_UP"
+                                    },
+                                    "rippleTarget": "MUSIC_PLAY_BUTTON_RIPPLE_TARGET_SELF"
+                                  }
+                                },
+                                "contentPosition": "MUSIC_ITEM_THUMBNAIL_OVERLAY_CONTENT_POSITION_BOTTOM_RIGHT",
+                                "displayStyle": "MUSIC_ITEM_THUMBNAIL_OVERLAY_DISPLAY_STYLE_HOVER"
+                              }
+                            },
+                            "thumbnailRenderer": {
+                              "musicThumbnailRenderer": {
+                                "thumbnail": {
+                                  "thumbnails": [
+                                    {
+                                      "height": 226,
+                                      "url": "https://yt3.googleusercontent.com/noUcA4GPG-x4Ykz3NH4b8OA3fYtAnNfEMBmQ5KV8Ev71sbEPIYFCOo75fPkzg7OtegK2W95WDcI2_QEf=w226-h226-l90-rj",
+                                      "width": 226
+                                    },
+                                    {
+                                      "height": 544,
+                                      "url": "https://yt3.googleusercontent.com/noUcA4GPG-x4Ykz3NH4b8OA3fYtAnNfEMBmQ5KV8Ev71sbEPIYFCOo75fPkzg7OtegK2W95WDcI2_QEf=w544-h544-l90-rj",
+                                      "width": 544
+                                    }
+                                  ]
+                                },
+                                "thumbnailCrop": "MUSIC_THUMBNAIL_CROP_UNSPECIFIED",
+                                "thumbnailScale": "MUSIC_THUMBNAIL_SCALE_ASPECT_FILL"
+                              }
+                            },
+                            "title": {
+                              "runs": [
+                                {
+                                  "navigationEndpoint": {
+                                    "browseEndpoint": {
+                                      "browseEndpointContextSupportedConfigs": {
+                                        "browseEndpointContextMusicConfig": {
+                                          "pageType": "MUSIC_PAGE_TYPE_PLAYLIST"
+                                        }
+                                      },
+                                      "browseId": "VLRDCLAK5uy_lxyYFz9HM1dHqshLRZTm2Vnyh6BMOgn6g",
+                                      "params": "ggMEgAKPAw%3D%3D"
+                                    }
+                                  },
+                                  "text": "Pivot Punjabi Rap"
+                                }
+                              ]
+                            }
+                          }
+                        },
+                        {
+                          "musicTwoRowItemRenderer": {
+                            "aspectRatio": "MUSIC_TWO_ROW_ITEM_THUMBNAIL_ASPECT_RATIO_SQUARE",
+                            "navigationEndpoint": {
+                              "browseEndpoint": {
+                                "browseEndpointContextSupportedConfigs": {
+                                  "browseEndpointContextMusicConfig": {
+                                    "pageType": "MUSIC_PAGE_TYPE_PLAYLIST"
+                                  }
+                                },
+                                "browseId": "VLRDCLAK5uy_lbfDqlFOiRJekoTwNgiES65gcham4ZelA",
+                                "params": "ggMEgAKPAw%3D%3D"
+                              }
+                            },
+                            "subtitle": {
+                              "runs": [
+                                {
+                                  "text": "Arijit Singh"
+                                },
+                                {
+                                  "text": ", "
+                                },
+                                {
+                                  "text": "Jubin Nautiyal"
+                                },
+                                {
+                                  "text": ", "
+                                },
+                                {
+                                  "text": "Amitabh Bhattacharya"
+                                },
+                                {
+                                  "text": ", "
+                                },
+                                {
+                                  "text": "Vishal Mishra"
+                                }
+                              ]
+                            },
+                            "thumbnailOverlay": {
+                              "musicItemThumbnailOverlayRenderer": {
+                                "background": {
+                                  "verticalGradient": {
+                                    "gradientLayerColors": [
+                                      "2147483648",
+                                      "0",
+                                      "0"
+                                    ]
+                                  }
+                                },
+                                "content": {
+                                  "musicPlayButtonRenderer": {
+                                    "activeBackgroundColor": 4278190080,
+                                    "activeScaleFactor": 1.2,
+                                    "backgroundColor": 2566914048,
+                                    "buttonSize": "MUSIC_PLAY_BUTTON_SIZE_MEDIUM",
+                                    "iconColor": 4294967295,
+                                    "iconLoadingColor": 1308622847,
+                                    "loadingIndicatorColor": 14745645,
+                                    "pauseIcon": {
+                                      "iconType": "PAUSE"
+                                    },
+                                    "playIcon": {
+                                      "iconType": "PLAY_ARROW"
+                                    },
+                                    "playNavigationEndpoint": {
+                                      "watchPlaylistEndpoint": {
+                                        "params": "wAEB",
+                                        "playlistId": "RDCLAK5uy_lbfDqlFOiRJekoTwNgiES65gcham4ZelA"
+                                      }
+                                    },
+                                    "playingIcon": {
+                                      "iconType": "VOLUME_UP"
+                                    },
+                                    "rippleTarget": "MUSIC_PLAY_BUTTON_RIPPLE_TARGET_SELF"
+                                  }
+                                },
+                                "contentPosition": "MUSIC_ITEM_THUMBNAIL_OVERLAY_CONTENT_POSITION_BOTTOM_RIGHT",
+                                "displayStyle": "MUSIC_ITEM_THUMBNAIL_OVERLAY_DISPLAY_STYLE_HOVER"
+                              }
+                            },
+                            "thumbnailRenderer": {
+                              "musicThumbnailRenderer": {
+                                "thumbnail": {
+                                  "thumbnails": [
+                                    {
+                                      "height": 226,
+                                      "url": "https://yt3.googleusercontent.com/_4wDydGoW46-zAVPmP7uvH9ooDJw20-jAUM4cyTlcvv35v6eNRGEDo1cwwAOi8520SRViXScUcFM87U=w226-h226-l90-rj",
+                                      "width": 226
+                                    },
+                                    {
+                                      "height": 544,
+                                      "url": "https://yt3.googleusercontent.com/_4wDydGoW46-zAVPmP7uvH9ooDJw20-jAUM4cyTlcvv35v6eNRGEDo1cwwAOi8520SRViXScUcFM87U=w544-h544-l90-rj",
+                                      "width": 544
+                                    }
+                                  ]
+                                },
+                                "thumbnailCrop": "MUSIC_THUMBNAIL_CROP_UNSPECIFIED",
+                                "thumbnailScale": "MUSIC_THUMBNAIL_SCALE_ASPECT_FILL"
+                              }
+                            },
+                            "title": {
+                              "runs": [
+                                {
+                                  "navigationEndpoint": {
+                                    "browseEndpoint": {
+                                      "browseEndpointContextSupportedConfigs": {
+                                        "browseEndpointContextMusicConfig": {
+                                          "pageType": "MUSIC_PAGE_TYPE_PLAYLIST"
+                                        }
+                                      },
+                                      "browseId": "VLRDCLAK5uy_lbfDqlFOiRJekoTwNgiES65gcham4ZelA",
+                                      "params": "ggMEgAKPAw%3D%3D"
+                                    }
+                                  },
+                                  "text": "Make Out Jams: Bollywood"
+                                }
+                              ]
+                            }
+                          }
+                        }
+                      ],
+                      "header": {
+                        "musicCarouselShelfBasicHeaderRenderer": {
+                          "headerStyle": "MUSIC_CAROUSEL_SHELF_BASIC_HEADER_STYLE_DEFAULT",
+                          "title": {
+                            "runs": [
+                              {
+                                "text": "Indian Music"
+                              }
+                            ]
+                          }
+                        }
+                      },
+                      "itemSize": "COLLECTION_STYLE_ITEM_SIZE_MEDIUM",
+                      "shelfId": "0be4d304-11ef-47b6-971f-95d33c140ae4"
+                    }
+                  },
+                  {
+                    "musicCarouselShelfRenderer": {
+                      "contents": [
+                        {
+                          "musicTwoRowItemRenderer": {
+                            "aspectRatio": "MUSIC_TWO_ROW_ITEM_THUMBNAIL_ASPECT_RATIO_SQUARE",
+                            "navigationEndpoint": {
+                              "browseEndpoint": {
+                                "browseEndpointContextSupportedConfigs": {
+                                  "browseEndpointContextMusicConfig": {
+                                    "pageType": "MUSIC_PAGE_TYPE_PLAYLIST"
+                                  }
+                                },
+                                "browseId": "VLRDCLAK5uy_kxCniKK0TJsWsKPHc1cRJ9nOgRfdYd8ag",
+                                "params": "ggMEgAKPAw%3D%3D"
+                              }
+                            },
+                            "subtitle": {
+                              "runs": [
+                                {
+                                  "text": "Nusrat Fateh Ali Khan"
+                                }
+                              ]
+                            },
+                            "thumbnailOverlay": {
+                              "musicItemThumbnailOverlayRenderer": {
+                                "background": {
+                                  "verticalGradient": {
+                                    "gradientLayerColors": [
+                                      "2147483648",
+                                      "0",
+                                      "0"
+                                    ]
+                                  }
+                                },
+                                "content": {
+                                  "musicPlayButtonRenderer": {
+                                    "activeBackgroundColor": 4278190080,
+                                    "activeScaleFactor": 1.2,
+                                    "backgroundColor": 2566914048,
+                                    "buttonSize": "MUSIC_PLAY_BUTTON_SIZE_MEDIUM",
+                                    "iconColor": 4294967295,
+                                    "iconLoadingColor": 1308622847,
+                                    "loadingIndicatorColor": 14745645,
+                                    "pauseIcon": {
+                                      "iconType": "PAUSE"
+                                    },
+                                    "playIcon": {
+                                      "iconType": "PLAY_ARROW"
+                                    },
+                                    "playNavigationEndpoint": {
+                                      "watchPlaylistEndpoint": {
+                                        "params": "wAEB",
+                                        "playlistId": "RDCLAK5uy_kxCniKK0TJsWsKPHc1cRJ9nOgRfdYd8ag"
+                                      }
+                                    },
+                                    "playingIcon": {
+                                      "iconType": "VOLUME_UP"
+                                    },
+                                    "rippleTarget": "MUSIC_PLAY_BUTTON_RIPPLE_TARGET_SELF"
+                                  }
+                                },
+                                "contentPosition": "MUSIC_ITEM_THUMBNAIL_OVERLAY_CONTENT_POSITION_BOTTOM_RIGHT",
+                                "displayStyle": "MUSIC_ITEM_THUMBNAIL_OVERLAY_DISPLAY_STYLE_HOVER"
+                              }
+                            },
+                            "thumbnailRenderer": {
+                              "musicThumbnailRenderer": {
+                                "thumbnail": {
+                                  "thumbnails": [
+                                    {
+                                      "height": 226,
+                                      "url": "https://yt3.googleusercontent.com/uPSfN2nNDLDgFlcBMrQKMhlmTN6s6VTzeLxV9USLheKGaGCb13GO1QD12AIei5ffZWjlMuDrz6vQH4k=w226-h226-l90-rj",
+                                      "width": 226
+                                    },
+                                    {
+                                      "height": 544,
+                                      "url": "https://yt3.googleusercontent.com/uPSfN2nNDLDgFlcBMrQKMhlmTN6s6VTzeLxV9USLheKGaGCb13GO1QD12AIei5ffZWjlMuDrz6vQH4k=w544-h544-l90-rj",
+                                      "width": 544
+                                    }
+                                  ]
+                                },
+                                "thumbnailCrop": "MUSIC_THUMBNAIL_CROP_UNSPECIFIED",
+                                "thumbnailScale": "MUSIC_THUMBNAIL_SCALE_ASPECT_FILL"
+                              }
+                            },
+                            "title": {
+                              "runs": [
+                                {
+                                  "navigationEndpoint": {
+                                    "browseEndpoint": {
+                                      "browseEndpointContextSupportedConfigs": {
+                                        "browseEndpointContextMusicConfig": {
+                                          "pageType": "MUSIC_PAGE_TYPE_PLAYLIST"
+                                        }
+                                      },
+                                      "browseId": "VLRDCLAK5uy_kxCniKK0TJsWsKPHc1cRJ9nOgRfdYd8ag",
+                                      "params": "ggMEgAKPAw%3D%3D"
+                                    }
+                                  },
+                                  "text": "Presenting Nusrat Fateh Ali Khan"
+                                }
+                              ]
+                            }
+                          }
+                        },
+                        {
+                          "musicTwoRowItemRenderer": {
+                            "aspectRatio": "MUSIC_TWO_ROW_ITEM_THUMBNAIL_ASPECT_RATIO_SQUARE",
+                            "navigationEndpoint": {
+                              "browseEndpoint": {
+                                "browseEndpointContextSupportedConfigs": {
+                                  "browseEndpointContextMusicConfig": {
+                                    "pageType": "MUSIC_PAGE_TYPE_PLAYLIST"
+                                  }
+                                },
+                                "browseId": "VLRDCLAK5uy_ldlzL2s_AGxVVjoBSwTwFoAdaWDwg_kzo",
+                                "params": "ggMEgAKPAw%3D%3D"
+                              }
+                            },
+                            "subtitle": {
+                              "runs": [
+                                {
+                                  "text": "Nusrat Fateh Ali Khan"
+                                },
+                                {
+                                  "text": ", "
+                                },
+                                {
+                                  "text": "Amjad Ghulam Fareed Sabri"
+                                },
+                                {
+                                  "text": ", "
+                                },
+                                {
+                                  "text": "Sabri Brothers"
+                                },
+                                {
+                                  "text": ", "
+                                },
+                                {
+                                  "text": "Raf Saperra"
+                                }
+                              ]
+                            },
+                            "thumbnailOverlay": {
+                              "musicItemThumbnailOverlayRenderer": {
+                                "background": {
+                                  "verticalGradient": {
+                                    "gradientLayerColors": [
+                                      "2147483648",
+                                      "0",
+                                      "0"
+                                    ]
+                                  }
+                                },
+                                "content": {
+                                  "musicPlayButtonRenderer": {
+                                    "activeBackgroundColor": 4278190080,
+                                    "activeScaleFactor": 1.2,
+                                    "backgroundColor": 2566914048,
+                                    "buttonSize": "MUSIC_PLAY_BUTTON_SIZE_MEDIUM",
+                                    "iconColor": 4294967295,
+                                    "iconLoadingColor": 1308622847,
+                                    "loadingIndicatorColor": 14745645,
+                                    "pauseIcon": {
+                                      "iconType": "PAUSE"
+                                    },
+                                    "playIcon": {
+                                      "iconType": "PLAY_ARROW"
+                                    },
+                                    "playNavigationEndpoint": {
+                                      "watchPlaylistEndpoint": {
+                                        "params": "wAEB",
+                                        "playlistId": "RDCLAK5uy_ldlzL2s_AGxVVjoBSwTwFoAdaWDwg_kzo"
+                                      }
+                                    },
+                                    "playingIcon": {
+                                      "iconType": "VOLUME_UP"
+                                    },
+                                    "rippleTarget": "MUSIC_PLAY_BUTTON_RIPPLE_TARGET_SELF"
+                                  }
+                                },
+                                "contentPosition": "MUSIC_ITEM_THUMBNAIL_OVERLAY_CONTENT_POSITION_BOTTOM_RIGHT",
+                                "displayStyle": "MUSIC_ITEM_THUMBNAIL_OVERLAY_DISPLAY_STYLE_HOVER"
+                              }
+                            },
+                            "thumbnailRenderer": {
+                              "musicThumbnailRenderer": {
+                                "thumbnail": {
+                                  "thumbnails": [
+                                    {
+                                      "height": 226,
+                                      "url": "https://yt3.googleusercontent.com/qtzvnsLihJZ2fU2OSpl1AQfy7TVFFj8PsSWYCXd8PYBaHIr1FmFdWhDEdVbj9LC3x4clIQmo19FTaZN2=w226-h226-l90-rj",
+                                      "width": 226
+                                    },
+                                    {
+                                      "height": 544,
+                                      "url": "https://yt3.googleusercontent.com/qtzvnsLihJZ2fU2OSpl1AQfy7TVFFj8PsSWYCXd8PYBaHIr1FmFdWhDEdVbj9LC3x4clIQmo19FTaZN2=w544-h544-l90-rj",
+                                      "width": 544
+                                    }
+                                  ]
+                                },
+                                "thumbnailCrop": "MUSIC_THUMBNAIL_CROP_UNSPECIFIED",
+                                "thumbnailScale": "MUSIC_THUMBNAIL_SCALE_ASPECT_FILL"
+                              }
+                            },
+                            "title": {
+                              "runs": [
+                                {
+                                  "navigationEndpoint": {
+                                    "browseEndpoint": {
+                                      "browseEndpointContextSupportedConfigs": {
+                                        "browseEndpointContextMusicConfig": {
+                                          "pageType": "MUSIC_PAGE_TYPE_PLAYLIST"
+                                        }
+                                      },
+                                      "browseId": "VLRDCLAK5uy_ldlzL2s_AGxVVjoBSwTwFoAdaWDwg_kzo",
+                                      "params": "ggMEgAKPAw%3D%3D"
+                                    }
+                                  },
+                                  "text": "Mehfil-e-Qawwali"
+                                }
+                              ]
+                            }
+                          }
+                        },
+                        {
+                          "musicTwoRowItemRenderer": {
+                            "aspectRatio": "MUSIC_TWO_ROW_ITEM_THUMBNAIL_ASPECT_RATIO_SQUARE",
+                            "navigationEndpoint": {
+                              "browseEndpoint": {
+                                "browseEndpointContextSupportedConfigs": {
+                                  "browseEndpointContextMusicConfig": {
+                                    "pageType": "MUSIC_PAGE_TYPE_PLAYLIST"
+                                  }
+                                },
+                                "browseId": "VLRDCLAK5uy_kt3gC0XuT4rhFT3nXCLAhprwdQ0xieyYA",
+                                "params": "ggMEgAKPAw%3D%3D"
+                              }
+                            },
+                            "subtitle": {
+                              "runs": [
+                                {
+                                  "text": "Arijit Singh"
+                                },
+                                {
+                                  "text": ", "
+                                },
+                                {
+                                  "text": "Pritam"
+                                },
+                                {
+                                  "text": ", "
+                                },
+                                {
+                                  "text": "Shreya Ghoshal"
+                                },
+                                {
+                                  "text": ", "
+                                },
+                                {
+                                  "text": "A. R. Rahman"
+                                }
+                              ]
+                            },
+                            "thumbnailOverlay": {
+                              "musicItemThumbnailOverlayRenderer": {
+                                "background": {
+                                  "verticalGradient": {
+                                    "gradientLayerColors": [
+                                      "2147483648",
+                                      "0",
+                                      "0"
+                                    ]
+                                  }
+                                },
+                                "content": {
+                                  "musicPlayButtonRenderer": {
+                                    "activeBackgroundColor": 4278190080,
+                                    "activeScaleFactor": 1.2,
+                                    "backgroundColor": 2566914048,
+                                    "buttonSize": "MUSIC_PLAY_BUTTON_SIZE_MEDIUM",
+                                    "iconColor": 4294967295,
+                                    "iconLoadingColor": 1308622847,
+                                    "loadingIndicatorColor": 14745645,
+                                    "pauseIcon": {
+                                      "iconType": "PAUSE"
+                                    },
+                                    "playIcon": {
+                                      "iconType": "PLAY_ARROW"
+                                    },
+                                    "playNavigationEndpoint": {
+                                      "watchPlaylistEndpoint": {
+                                        "params": "wAEB",
+                                        "playlistId": "RDCLAK5uy_kt3gC0XuT4rhFT3nXCLAhprwdQ0xieyYA"
+                                      }
+                                    },
+                                    "playingIcon": {
+                                      "iconType": "VOLUME_UP"
+                                    },
+                                    "rippleTarget": "MUSIC_PLAY_BUTTON_RIPPLE_TARGET_SELF"
+                                  }
+                                },
+                                "contentPosition": "MUSIC_ITEM_THUMBNAIL_OVERLAY_CONTENT_POSITION_BOTTOM_RIGHT",
+                                "displayStyle": "MUSIC_ITEM_THUMBNAIL_OVERLAY_DISPLAY_STYLE_HOVER"
+                              }
+                            },
+                            "thumbnailRenderer": {
+                              "musicThumbnailRenderer": {
+                                "thumbnail": {
+                                  "thumbnails": [
+                                    {
+                                      "height": 226,
+                                      "url": "https://yt3.googleusercontent.com/tpqWpwWb2JoXKjJiMTQefR49ZDn6IZ0wPiSItwJyIyh09dAl0BQfE7Xay4p5zIENq52uSbdmd_Nbjda0=w226-h226-l90-rj",
+                                      "width": 226
+                                    },
+                                    {
+                                      "height": 544,
+                                      "url": "https://yt3.googleusercontent.com/tpqWpwWb2JoXKjJiMTQefR49ZDn6IZ0wPiSItwJyIyh09dAl0BQfE7Xay4p5zIENq52uSbdmd_Nbjda0=w544-h544-l90-rj",
+                                      "width": 544
+                                    }
+                                  ]
+                                },
+                                "thumbnailCrop": "MUSIC_THUMBNAIL_CROP_UNSPECIFIED",
+                                "thumbnailScale": "MUSIC_THUMBNAIL_SCALE_ASPECT_FILL"
+                              }
+                            },
+                            "title": {
+                              "runs": [
+                                {
+                                  "navigationEndpoint": {
+                                    "browseEndpoint": {
+                                      "browseEndpointContextSupportedConfigs": {
+                                        "browseEndpointContextMusicConfig": {
+                                          "pageType": "MUSIC_PAGE_TYPE_PLAYLIST"
+                                        }
+                                      },
+                                      "browseId": "VLRDCLAK5uy_kt3gC0XuT4rhFT3nXCLAhprwdQ0xieyYA",
+                                      "params": "ggMEgAKPAw%3D%3D"
+                                    }
+                                  },
+                                  "text": "Ishq Sufiyana\t\t\t\t"
+                                }
+                              ]
+                            }
+                          }
+                        },
+                        {
+                          "musicTwoRowItemRenderer": {
+                            "aspectRatio": "MUSIC_TWO_ROW_ITEM_THUMBNAIL_ASPECT_RATIO_SQUARE",
+                            "navigationEndpoint": {
+                              "browseEndpoint": {
+                                "browseEndpointContextSupportedConfigs": {
+                                  "browseEndpointContextMusicConfig": {
+                                    "pageType": "MUSIC_PAGE_TYPE_PLAYLIST"
+                                  }
+                                },
+                                "browseId": "VLRDCLAK5uy_kxUwZ8SiXA0Jn_rLDMeXvKeCSIsh3BZdQ",
+                                "params": "ggMEgAKPAw%3D%3D"
+                              }
+                            },
+                            "subtitle": {
+                              "runs": [
+                                {
+                                  "text": "Rahat Fateh Ali Khan"
+                                },
+                                {
+                                  "text": ", "
+                                },
+                                {
+                                  "text": "Mohammed Rafi"
+                                },
+                                {
+                                  "text": ", "
+                                },
+                                {
+                                  "text": "A. R. Rahman"
+                                },
+                                {
+                                  "text": ", "
+                                },
+                                {
+                                  "text": "Nusrat Fateh Ali Khan"
+                                }
+                              ]
+                            },
+                            "thumbnailOverlay": {
+                              "musicItemThumbnailOverlayRenderer": {
+                                "background": {
+                                  "verticalGradient": {
+                                    "gradientLayerColors": [
+                                      "2147483648",
+                                      "0",
+                                      "0"
+                                    ]
+                                  }
+                                },
+                                "content": {
+                                  "musicPlayButtonRenderer": {
+                                    "activeBackgroundColor": 4278190080,
+                                    "activeScaleFactor": 1.2,
+                                    "backgroundColor": 2566914048,
+                                    "buttonSize": "MUSIC_PLAY_BUTTON_SIZE_MEDIUM",
+                                    "iconColor": 4294967295,
+                                    "iconLoadingColor": 1308622847,
+                                    "loadingIndicatorColor": 14745645,
+                                    "pauseIcon": {
+                                      "iconType": "PAUSE"
+                                    },
+                                    "playIcon": {
+                                      "iconType": "PLAY_ARROW"
+                                    },
+                                    "playNavigationEndpoint": {
+                                      "watchPlaylistEndpoint": {
+                                        "params": "wAEB",
+                                        "playlistId": "RDCLAK5uy_kxUwZ8SiXA0Jn_rLDMeXvKeCSIsh3BZdQ"
+                                      }
+                                    },
+                                    "playingIcon": {
+                                      "iconType": "VOLUME_UP"
+                                    },
+                                    "rippleTarget": "MUSIC_PLAY_BUTTON_RIPPLE_TARGET_SELF"
+                                  }
+                                },
+                                "contentPosition": "MUSIC_ITEM_THUMBNAIL_OVERLAY_CONTENT_POSITION_BOTTOM_RIGHT",
+                                "displayStyle": "MUSIC_ITEM_THUMBNAIL_OVERLAY_DISPLAY_STYLE_HOVER"
+                              }
+                            },
+                            "thumbnailRenderer": {
+                              "musicThumbnailRenderer": {
+                                "thumbnail": {
+                                  "thumbnails": [
+                                    {
+                                      "height": 226,
+                                      "url": "https://yt3.googleusercontent.com/U5nJI6VxwD7ueiSeXog0TlO0cdWlxiLZgLQ_lO3mbK0mCqoTtyke6ra_wKRdU3p4Yhxz7IrcA7Dys3Fi=w226-h226-l90-rj",
+                                      "width": 226
+                                    },
+                                    {
+                                      "height": 544,
+                                      "url": "https://yt3.googleusercontent.com/U5nJI6VxwD7ueiSeXog0TlO0cdWlxiLZgLQ_lO3mbK0mCqoTtyke6ra_wKRdU3p4Yhxz7IrcA7Dys3Fi=w544-h544-l90-rj",
+                                      "width": 544
+                                    }
+                                  ]
+                                },
+                                "thumbnailCrop": "MUSIC_THUMBNAIL_CROP_UNSPECIFIED",
+                                "thumbnailScale": "MUSIC_THUMBNAIL_SCALE_ASPECT_FILL"
+                              }
+                            },
+                            "title": {
+                              "runs": [
+                                {
+                                  "navigationEndpoint": {
+                                    "browseEndpoint": {
+                                      "browseEndpointContextSupportedConfigs": {
+                                        "browseEndpointContextMusicConfig": {
+                                          "pageType": "MUSIC_PAGE_TYPE_PLAYLIST"
+                                        }
+                                      },
+                                      "browseId": "VLRDCLAK5uy_kxUwZ8SiXA0Jn_rLDMeXvKeCSIsh3BZdQ",
+                                      "params": "ggMEgAKPAw%3D%3D"
+                                    }
+                                  },
+                                  "text": "Bollywood Qawwali Night"
+                                }
+                              ]
+                            }
+                          }
+                        },
+                        {
+                          "musicTwoRowItemRenderer": {
+                            "aspectRatio": "MUSIC_TWO_ROW_ITEM_THUMBNAIL_ASPECT_RATIO_SQUARE",
+                            "navigationEndpoint": {
+                              "browseEndpoint": {
+                                "browseEndpointContextSupportedConfigs": {
+                                  "browseEndpointContextMusicConfig": {
+                                    "pageType": "MUSIC_PAGE_TYPE_PLAYLIST"
+                                  }
+                                },
+                                "browseId": "VLRDCLAK5uy_kOLGjpqXd4h_bstcCT4yx-JR-EMqZJQAE",
+                                "params": "ggMEgAKPAw%3D%3D"
+                              }
+                            },
+                            "subtitle": {
+                              "runs": [
+                                {
+                                  "text": "Sajjad Ali"
+                                },
+                                {
+                                  "text": ", "
+                                },
+                                {
+                                  "text": "Atif Aslam"
+                                },
+                                {
+                                  "text": ", "
+                                },
+                                {
+                                  "text": "Imran Khan"
+                                },
+                                {
+                                  "text": ", "
+                                },
+                                {
+                                  "text": "Rahat Fateh Ali Khan"
+                                }
+                              ]
+                            },
+                            "thumbnailOverlay": {
+                              "musicItemThumbnailOverlayRenderer": {
+                                "background": {
+                                  "verticalGradient": {
+                                    "gradientLayerColors": [
+                                      "2147483648",
+                                      "0",
+                                      "0"
+                                    ]
+                                  }
+                                },
+                                "content": {
+                                  "musicPlayButtonRenderer": {
+                                    "activeBackgroundColor": 4278190080,
+                                    "activeScaleFactor": 1.2,
+                                    "backgroundColor": 2566914048,
+                                    "buttonSize": "MUSIC_PLAY_BUTTON_SIZE_MEDIUM",
+                                    "iconColor": 4294967295,
+                                    "iconLoadingColor": 1308622847,
+                                    "loadingIndicatorColor": 14745645,
+                                    "pauseIcon": {
+                                      "iconType": "PAUSE"
+                                    },
+                                    "playIcon": {
+                                      "iconType": "PLAY_ARROW"
+                                    },
+                                    "playNavigationEndpoint": {
+                                      "watchPlaylistEndpoint": {
+                                        "params": "wAEB",
+                                        "playlistId": "RDCLAK5uy_kOLGjpqXd4h_bstcCT4yx-JR-EMqZJQAE"
+                                      }
+                                    },
+                                    "playingIcon": {
+                                      "iconType": "VOLUME_UP"
+                                    },
+                                    "rippleTarget": "MUSIC_PLAY_BUTTON_RIPPLE_TARGET_SELF"
+                                  }
+                                },
+                                "contentPosition": "MUSIC_ITEM_THUMBNAIL_OVERLAY_CONTENT_POSITION_BOTTOM_RIGHT",
+                                "displayStyle": "MUSIC_ITEM_THUMBNAIL_OVERLAY_DISPLAY_STYLE_HOVER"
+                              }
+                            },
+                            "thumbnailRenderer": {
+                              "musicThumbnailRenderer": {
+                                "thumbnail": {
+                                  "thumbnails": [
+                                    {
+                                      "height": 226,
+                                      "url": "https://yt3.googleusercontent.com/fl7xbOzDfmHkOQ0iMApTq9aI7wgTBXH_CVibFJc3dsEuh7-N6SkxXoSIHwVnh4FxIqPJc3Zo93IWlw=w226-h226-l90-rj",
+                                      "width": 226
+                                    },
+                                    {
+                                      "height": 544,
+                                      "url": "https://yt3.googleusercontent.com/fl7xbOzDfmHkOQ0iMApTq9aI7wgTBXH_CVibFJc3dsEuh7-N6SkxXoSIHwVnh4FxIqPJc3Zo93IWlw=w544-h544-l90-rj",
+                                      "width": 544
+                                    }
+                                  ]
+                                },
+                                "thumbnailCrop": "MUSIC_THUMBNAIL_CROP_UNSPECIFIED",
+                                "thumbnailScale": "MUSIC_THUMBNAIL_SCALE_ASPECT_FILL"
+                              }
+                            },
+                            "title": {
+                              "runs": [
+                                {
+                                  "navigationEndpoint": {
+                                    "browseEndpoint": {
+                                      "browseEndpointContextSupportedConfigs": {
+                                        "browseEndpointContextMusicConfig": {
+                                          "pageType": "MUSIC_PAGE_TYPE_PLAYLIST"
+                                        }
+                                      },
+                                      "browseId": "VLRDCLAK5uy_kOLGjpqXd4h_bstcCT4yx-JR-EMqZJQAE",
+                                      "params": "ggMEgAKPAw%3D%3D"
+                                    }
+                                  },
+                                  "text": "Iconic Pakistani Hits"
+                                }
+                              ]
+                            }
+                          }
+                        },
+                        {
+                          "musicTwoRowItemRenderer": {
+                            "aspectRatio": "MUSIC_TWO_ROW_ITEM_THUMBNAIL_ASPECT_RATIO_SQUARE",
+                            "navigationEndpoint": {
+                              "browseEndpoint": {
+                                "browseEndpointContextSupportedConfigs": {
+                                  "browseEndpointContextMusicConfig": {
+                                    "pageType": "MUSIC_PAGE_TYPE_PLAYLIST"
+                                  }
+                                },
+                                "browseId": "VLRDCLAK5uy_nusa99pjb23HT86uCZf-JW2rjJIGnpp_g",
+                                "params": "ggMEgAKPAw%3D%3D"
+                              }
+                            },
+                            "subtitle": {
+                              "runs": [
+                                {
+                                  "text": "Jagjit Singh"
+                                },
+                                {
+                                  "text": ", "
+                                },
+                                {
+                                  "text": "Ghulam Ali Khan"
+                                },
+                                {
+                                  "text": ", "
+                                },
+                                {
+                                  "text": "Hariharan"
+                                },
+                                {
+                                  "text": ", "
+                                },
+                                {
+                                  "text": "Pankaj Udhas"
+                                }
+                              ]
+                            },
+                            "thumbnailOverlay": {
+                              "musicItemThumbnailOverlayRenderer": {
+                                "background": {
+                                  "verticalGradient": {
+                                    "gradientLayerColors": [
+                                      "2147483648",
+                                      "0",
+                                      "0"
+                                    ]
+                                  }
+                                },
+                                "content": {
+                                  "musicPlayButtonRenderer": {
+                                    "activeBackgroundColor": 4278190080,
+                                    "activeScaleFactor": 1.2,
+                                    "backgroundColor": 2566914048,
+                                    "buttonSize": "MUSIC_PLAY_BUTTON_SIZE_MEDIUM",
+                                    "iconColor": 4294967295,
+                                    "iconLoadingColor": 1308622847,
+                                    "loadingIndicatorColor": 14745645,
+                                    "pauseIcon": {
+                                      "iconType": "PAUSE"
+                                    },
+                                    "playIcon": {
+                                      "iconType": "PLAY_ARROW"
+                                    },
+                                    "playNavigationEndpoint": {
+                                      "watchPlaylistEndpoint": {
+                                        "params": "wAEB",
+                                        "playlistId": "RDCLAK5uy_nusa99pjb23HT86uCZf-JW2rjJIGnpp_g"
+                                      }
+                                    },
+                                    "playingIcon": {
+                                      "iconType": "VOLUME_UP"
+                                    },
+                                    "rippleTarget": "MUSIC_PLAY_BUTTON_RIPPLE_TARGET_SELF"
+                                  }
+                                },
+                                "contentPosition": "MUSIC_ITEM_THUMBNAIL_OVERLAY_CONTENT_POSITION_BOTTOM_RIGHT",
+                                "displayStyle": "MUSIC_ITEM_THUMBNAIL_OVERLAY_DISPLAY_STYLE_HOVER"
+                              }
+                            },
+                            "thumbnailRenderer": {
+                              "musicThumbnailRenderer": {
+                                "thumbnail": {
+                                  "thumbnails": [
+                                    {
+                                      "height": 226,
+                                      "url": "https://yt3.googleusercontent.com/aHsQaFmYbVSNUvFhG7qzz6fuOxEPIj6JksWrnroisB38aOO1AVFmx7WkYUDViiJm5i2-MJRkaZwdVg0=w226-h226-l90-rj",
+                                      "width": 226
+                                    },
+                                    {
+                                      "height": 544,
+                                      "url": "https://yt3.googleusercontent.com/aHsQaFmYbVSNUvFhG7qzz6fuOxEPIj6JksWrnroisB38aOO1AVFmx7WkYUDViiJm5i2-MJRkaZwdVg0=w544-h544-l90-rj",
+                                      "width": 544
+                                    }
+                                  ]
+                                },
+                                "thumbnailCrop": "MUSIC_THUMBNAIL_CROP_UNSPECIFIED",
+                                "thumbnailScale": "MUSIC_THUMBNAIL_SCALE_ASPECT_FILL"
+                              }
+                            },
+                            "title": {
+                              "runs": [
+                                {
+                                  "navigationEndpoint": {
+                                    "browseEndpoint": {
+                                      "browseEndpointContextSupportedConfigs": {
+                                        "browseEndpointContextMusicConfig": {
+                                          "pageType": "MUSIC_PAGE_TYPE_PLAYLIST"
+                                        }
+                                      },
+                                      "browseId": "VLRDCLAK5uy_nusa99pjb23HT86uCZf-JW2rjJIGnpp_g",
+                                      "params": "ggMEgAKPAw%3D%3D"
+                                    }
+                                  },
+                                  "text": "Ghazal Essentials"
+                                }
+                              ]
+                            }
+                          }
+                        },
+                        {
+                          "musicTwoRowItemRenderer": {
+                            "aspectRatio": "MUSIC_TWO_ROW_ITEM_THUMBNAIL_ASPECT_RATIO_SQUARE",
+                            "navigationEndpoint": {
+                              "browseEndpoint": {
+                                "browseEndpointContextSupportedConfigs": {
+                                  "browseEndpointContextMusicConfig": {
+                                    "pageType": "MUSIC_PAGE_TYPE_PLAYLIST"
+                                  }
+                                },
+                                "browseId": "VLRDCLAK5uy_mQNyY3qA7JjJTFv1u0KgSqpcs5wlgHMcI",
+                                "params": "ggMEgAKPAw%3D%3D"
+                              }
+                            },
+                            "subtitle": {
+                              "runs": [
+                                {
+                                  "text": "Meesha Shafi"
+                                },
+                                {
+                                  "text": ", "
+                                },
+                                {
+                                  "text": "Momina Mustehsan"
+                                },
+                                {
+                                  "text": ", "
+                                },
+                                {
+                                  "text": "Zeeshan Ali"
+                                },
+                                {
+                                  "text": ", "
+                                },
+                                {
+                                  "text": "Zohaib Kazi"
+                                }
+                              ]
+                            },
+                            "thumbnailOverlay": {
+                              "musicItemThumbnailOverlayRenderer": {
+                                "background": {
+                                  "verticalGradient": {
+                                    "gradientLayerColors": [
+                                      "2147483648",
+                                      "0",
+                                      "0"
+                                    ]
+                                  }
+                                },
+                                "content": {
+                                  "musicPlayButtonRenderer": {
+                                    "activeBackgroundColor": 4278190080,
+                                    "activeScaleFactor": 1.2,
+                                    "backgroundColor": 2566914048,
+                                    "buttonSize": "MUSIC_PLAY_BUTTON_SIZE_MEDIUM",
+                                    "iconColor": 4294967295,
+                                    "iconLoadingColor": 1308622847,
+                                    "loadingIndicatorColor": 14745645,
+                                    "pauseIcon": {
+                                      "iconType": "PAUSE"
+                                    },
+                                    "playIcon": {
+                                      "iconType": "PLAY_ARROW"
+                                    },
+                                    "playNavigationEndpoint": {
+                                      "watchPlaylistEndpoint": {
+                                        "params": "wAEB",
+                                        "playlistId": "RDCLAK5uy_mQNyY3qA7JjJTFv1u0KgSqpcs5wlgHMcI"
+                                      }
+                                    },
+                                    "playingIcon": {
+                                      "iconType": "VOLUME_UP"
+                                    },
+                                    "rippleTarget": "MUSIC_PLAY_BUTTON_RIPPLE_TARGET_SELF"
+                                  }
+                                },
+                                "contentPosition": "MUSIC_ITEM_THUMBNAIL_OVERLAY_CONTENT_POSITION_BOTTOM_RIGHT",
+                                "displayStyle": "MUSIC_ITEM_THUMBNAIL_OVERLAY_DISPLAY_STYLE_HOVER"
+                              }
+                            },
+                            "thumbnailRenderer": {
+                              "musicThumbnailRenderer": {
+                                "thumbnail": {
+                                  "thumbnails": [
+                                    {
+                                      "height": 226,
+                                      "url": "https://yt3.googleusercontent.com/7h34tx8JUS1FnA6oO4ZEuOjmrzyzUnS2g1_JjKGJX1DHb1odmHfL4PjmtfBS33ANh175ouoTXAmPtc9r=w226-h226-l90-rj",
+                                      "width": 226
+                                    },
+                                    {
+                                      "height": 544,
+                                      "url": "https://yt3.googleusercontent.com/7h34tx8JUS1FnA6oO4ZEuOjmrzyzUnS2g1_JjKGJX1DHb1odmHfL4PjmtfBS33ANh175ouoTXAmPtc9r=w544-h544-l90-rj",
+                                      "width": 544
+                                    }
+                                  ]
+                                },
+                                "thumbnailCrop": "MUSIC_THUMBNAIL_CROP_UNSPECIFIED",
+                                "thumbnailScale": "MUSIC_THUMBNAIL_SCALE_ASPECT_FILL"
+                              }
+                            },
+                            "title": {
+                              "runs": [
+                                {
+                                  "navigationEndpoint": {
+                                    "browseEndpoint": {
+                                      "browseEndpointContextSupportedConfigs": {
+                                        "browseEndpointContextMusicConfig": {
+                                          "pageType": "MUSIC_PAGE_TYPE_PLAYLIST"
+                                        }
+                                      },
+                                      "browseId": "VLRDCLAK5uy_mQNyY3qA7JjJTFv1u0KgSqpcs5wlgHMcI",
+                                      "params": "ggMEgAKPAw%3D%3D"
+                                    }
+                                  },
+                                  "text": "Urdu Jams"
+                                }
+                              ]
+                            }
+                          }
+                        },
+                        {
+                          "musicTwoRowItemRenderer": {
+                            "aspectRatio": "MUSIC_TWO_ROW_ITEM_THUMBNAIL_ASPECT_RATIO_SQUARE",
+                            "navigationEndpoint": {
+                              "browseEndpoint": {
+                                "browseEndpointContextSupportedConfigs": {
+                                  "browseEndpointContextMusicConfig": {
+                                    "pageType": "MUSIC_PAGE_TYPE_PLAYLIST"
+                                  }
+                                },
+                                "browseId": "VLRDCLAK5uy_lK5iSBOBS-KGU3M_U4DkBtn167gR-hrOw",
+                                "params": "ggMEgAKPAw%3D%3D"
+                              }
+                            },
+                            "subtitle": {
+                              "runs": [
+                                {
+                                  "text": "Abida Parveen"
+                                },
+                                {
+                                  "text": ", "
+                                },
+                                {
+                                  "text": "Zain Zohaib"
+                                },
+                                {
+                                  "text": ", "
+                                },
+                                {
+                                  "text": "Nusrat Fateh Ali Khan"
+                                },
+                                {
+                                  "text": ", "
+                                },
+                                {
+                                  "text": "Naseebo Lal"
+                                }
+                              ]
+                            },
+                            "thumbnailOverlay": {
+                              "musicItemThumbnailOverlayRenderer": {
+                                "background": {
+                                  "verticalGradient": {
+                                    "gradientLayerColors": [
+                                      "2147483648",
+                                      "0",
+                                      "0"
+                                    ]
+                                  }
+                                },
+                                "content": {
+                                  "musicPlayButtonRenderer": {
+                                    "activeBackgroundColor": 4278190080,
+                                    "activeScaleFactor": 1.2,
+                                    "backgroundColor": 2566914048,
+                                    "buttonSize": "MUSIC_PLAY_BUTTON_SIZE_MEDIUM",
+                                    "iconColor": 4294967295,
+                                    "iconLoadingColor": 1308622847,
+                                    "loadingIndicatorColor": 14745645,
+                                    "pauseIcon": {
+                                      "iconType": "PAUSE"
+                                    },
+                                    "playIcon": {
+                                      "iconType": "PLAY_ARROW"
+                                    },
+                                    "playNavigationEndpoint": {
+                                      "watchPlaylistEndpoint": {
+                                        "params": "wAEB",
+                                        "playlistId": "RDCLAK5uy_lK5iSBOBS-KGU3M_U4DkBtn167gR-hrOw"
+                                      }
+                                    },
+                                    "playingIcon": {
+                                      "iconType": "VOLUME_UP"
+                                    },
+                                    "rippleTarget": "MUSIC_PLAY_BUTTON_RIPPLE_TARGET_SELF"
+                                  }
+                                },
+                                "contentPosition": "MUSIC_ITEM_THUMBNAIL_OVERLAY_CONTENT_POSITION_BOTTOM_RIGHT",
+                                "displayStyle": "MUSIC_ITEM_THUMBNAIL_OVERLAY_DISPLAY_STYLE_HOVER"
+                              }
+                            },
+                            "thumbnailRenderer": {
+                              "musicThumbnailRenderer": {
+                                "thumbnail": {
+                                  "thumbnails": [
+                                    {
+                                      "height": 226,
+                                      "url": "https://yt3.googleusercontent.com/sca92nIBhpnsQY9ZATz0Vwuo5EB0OnbaJamsPH0W73TUt1QxCAffsMWiq2-OonRfi7XD7G522ASW72A=w226-h226-l90-rj",
+                                      "width": 226
+                                    },
+                                    {
+                                      "height": 544,
+                                      "url": "https://yt3.googleusercontent.com/sca92nIBhpnsQY9ZATz0Vwuo5EB0OnbaJamsPH0W73TUt1QxCAffsMWiq2-OonRfi7XD7G522ASW72A=w544-h544-l90-rj",
+                                      "width": 544
+                                    }
+                                  ]
+                                },
+                                "thumbnailCrop": "MUSIC_THUMBNAIL_CROP_UNSPECIFIED",
+                                "thumbnailScale": "MUSIC_THUMBNAIL_SCALE_ASPECT_FILL"
+                              }
+                            },
+                            "title": {
+                              "runs": [
+                                {
+                                  "navigationEndpoint": {
+                                    "browseEndpoint": {
+                                      "browseEndpointContextSupportedConfigs": {
+                                        "browseEndpointContextMusicConfig": {
+                                          "pageType": "MUSIC_PAGE_TYPE_PLAYLIST"
+                                        }
+                                      },
+                                      "browseId": "VLRDCLAK5uy_lK5iSBOBS-KGU3M_U4DkBtn167gR-hrOw",
+                                      "params": "ggMEgAKPAw%3D%3D"
+                                    }
+                                  },
+                                  "text": "Main Sufi Hoon"
+                                }
+                              ]
+                            }
+                          }
+                        },
+                        {
+                          "musicTwoRowItemRenderer": {
+                            "aspectRatio": "MUSIC_TWO_ROW_ITEM_THUMBNAIL_ASPECT_RATIO_SQUARE",
+                            "navigationEndpoint": {
+                              "browseEndpoint": {
+                                "browseEndpointContextSupportedConfigs": {
+                                  "browseEndpointContextMusicConfig": {
+                                    "pageType": "MUSIC_PAGE_TYPE_PLAYLIST"
+                                  }
+                                },
+                                "browseId": "VLRDCLAK5uy_ngT3H4Vu-YMwwjFPt6Ocr3n7j2l-cUAeQ",
+                                "params": "ggMEgAKPAw%3D%3D"
+                              }
+                            },
+                            "subtitle": {
+                              "runs": [
+                                {
+                                  "text": "A. R. Rahman"
+                                },
+                                {
+                                  "text": ", "
+                                },
+                                {
+                                  "text": "Rahat Fateh Ali Khan"
+                                },
+                                {
+                                  "text": ", "
+                                },
+                                {
+                                  "text": "Shankar Ehsaan Loy"
+                                },
+                                {
+                                  "text": ", "
+                                },
+                                {
+                                  "text": "Pritam"
+                                }
+                              ]
+                            },
+                            "thumbnailOverlay": {
+                              "musicItemThumbnailOverlayRenderer": {
+                                "background": {
+                                  "verticalGradient": {
+                                    "gradientLayerColors": [
+                                      "2147483648",
+                                      "0",
+                                      "0"
+                                    ]
+                                  }
+                                },
+                                "content": {
+                                  "musicPlayButtonRenderer": {
+                                    "activeBackgroundColor": 4278190080,
+                                    "activeScaleFactor": 1.2,
+                                    "backgroundColor": 2566914048,
+                                    "buttonSize": "MUSIC_PLAY_BUTTON_SIZE_MEDIUM",
+                                    "iconColor": 4294967295,
+                                    "iconLoadingColor": 1308622847,
+                                    "loadingIndicatorColor": 14745645,
+                                    "pauseIcon": {
+                                      "iconType": "PAUSE"
+                                    },
+                                    "playIcon": {
+                                      "iconType": "PLAY_ARROW"
+                                    },
+                                    "playNavigationEndpoint": {
+                                      "watchPlaylistEndpoint": {
+                                        "params": "wAEB",
+                                        "playlistId": "RDCLAK5uy_ngT3H4Vu-YMwwjFPt6Ocr3n7j2l-cUAeQ"
+                                      }
+                                    },
+                                    "playingIcon": {
+                                      "iconType": "VOLUME_UP"
+                                    },
+                                    "rippleTarget": "MUSIC_PLAY_BUTTON_RIPPLE_TARGET_SELF"
+                                  }
+                                },
+                                "contentPosition": "MUSIC_ITEM_THUMBNAIL_OVERLAY_CONTENT_POSITION_BOTTOM_RIGHT",
+                                "displayStyle": "MUSIC_ITEM_THUMBNAIL_OVERLAY_DISPLAY_STYLE_HOVER"
+                              }
+                            },
+                            "thumbnailRenderer": {
+                              "musicThumbnailRenderer": {
+                                "thumbnail": {
+                                  "thumbnails": [
+                                    {
+                                      "height": 226,
+                                      "url": "https://yt3.googleusercontent.com/S61dzCqx0Piyuuy2lLsaDxmCVbwZHhOHnwJCX_qYrURFGQd1rVIvTsAE9cWn4tfyKobc1H8ByyGBZh5G=w226-h226-l90-rj",
+                                      "width": 226
+                                    },
+                                    {
+                                      "height": 544,
+                                      "url": "https://yt3.googleusercontent.com/S61dzCqx0Piyuuy2lLsaDxmCVbwZHhOHnwJCX_qYrURFGQd1rVIvTsAE9cWn4tfyKobc1H8ByyGBZh5G=w544-h544-l90-rj",
+                                      "width": 544
+                                    }
+                                  ]
+                                },
+                                "thumbnailCrop": "MUSIC_THUMBNAIL_CROP_UNSPECIFIED",
+                                "thumbnailScale": "MUSIC_THUMBNAIL_SCALE_ASPECT_FILL"
+                              }
+                            },
+                            "title": {
+                              "runs": [
+                                {
+                                  "navigationEndpoint": {
+                                    "browseEndpoint": {
+                                      "browseEndpointContextSupportedConfigs": {
+                                        "browseEndpointContextMusicConfig": {
+                                          "pageType": "MUSIC_PAGE_TYPE_PLAYLIST"
+                                        }
+                                      },
+                                      "browseId": "VLRDCLAK5uy_ngT3H4Vu-YMwwjFPt6Ocr3n7j2l-cUAeQ",
+                                      "params": "ggMEgAKPAw%3D%3D"
+                                    }
+                                  },
+                                  "text": "Bollywood Sufi Essentials"
+                                }
+                              ]
+                            }
+                          }
+                        },
+                        {
+                          "musicTwoRowItemRenderer": {
+                            "aspectRatio": "MUSIC_TWO_ROW_ITEM_THUMBNAIL_ASPECT_RATIO_SQUARE",
+                            "navigationEndpoint": {
+                              "browseEndpoint": {
+                                "browseEndpointContextSupportedConfigs": {
+                                  "browseEndpointContextMusicConfig": {
+                                    "pageType": "MUSIC_PAGE_TYPE_PLAYLIST"
+                                  }
+                                },
+                                "browseId": "VLRDCLAK5uy_lUmSYUAE42YwpZmrRmLS6rBvfeaZ1y_P4",
+                                "params": "ggMEgAKPAw%3D%3D"
+                              }
+                            },
+                            "subtitle": {
+                              "runs": [
+                                {
+                                  "text": "Ghulam Ali Khan"
+                                },
+                                {
+                                  "text": ", "
+                                },
+                                {
+                                  "text": "Mehdi Hassan"
+                                },
+                                {
+                                  "text": ", "
+                                },
+                                {
+                                  "text": "Farida Khanum"
+                                },
+                                {
+                                  "text": ", "
+                                },
+                                {
+                                  "text": "Ustad Amanat Ali Khan"
+                                }
+                              ]
+                            },
+                            "thumbnailOverlay": {
+                              "musicItemThumbnailOverlayRenderer": {
+                                "background": {
+                                  "verticalGradient": {
+                                    "gradientLayerColors": [
+                                      "2147483648",
+                                      "0",
+                                      "0"
+                                    ]
+                                  }
+                                },
+                                "content": {
+                                  "musicPlayButtonRenderer": {
+                                    "activeBackgroundColor": 4278190080,
+                                    "activeScaleFactor": 1.2,
+                                    "backgroundColor": 2566914048,
+                                    "buttonSize": "MUSIC_PLAY_BUTTON_SIZE_MEDIUM",
+                                    "iconColor": 4294967295,
+                                    "iconLoadingColor": 1308622847,
+                                    "loadingIndicatorColor": 14745645,
+                                    "pauseIcon": {
+                                      "iconType": "PAUSE"
+                                    },
+                                    "playIcon": {
+                                      "iconType": "PLAY_ARROW"
+                                    },
+                                    "playNavigationEndpoint": {
+                                      "watchPlaylistEndpoint": {
+                                        "params": "wAEB",
+                                        "playlistId": "RDCLAK5uy_lUmSYUAE42YwpZmrRmLS6rBvfeaZ1y_P4"
+                                      }
+                                    },
+                                    "playingIcon": {
+                                      "iconType": "VOLUME_UP"
+                                    },
+                                    "rippleTarget": "MUSIC_PLAY_BUTTON_RIPPLE_TARGET_SELF"
+                                  }
+                                },
+                                "contentPosition": "MUSIC_ITEM_THUMBNAIL_OVERLAY_CONTENT_POSITION_BOTTOM_RIGHT",
+                                "displayStyle": "MUSIC_ITEM_THUMBNAIL_OVERLAY_DISPLAY_STYLE_HOVER"
+                              }
+                            },
+                            "thumbnailRenderer": {
+                              "musicThumbnailRenderer": {
+                                "thumbnail": {
+                                  "thumbnails": [
+                                    {
+                                      "height": 226,
+                                      "url": "https://yt3.googleusercontent.com/ai39OP8yUQ16w78j96tLwEswPlTKmfoBe7kPuBX78b2B7inxrnk7N54jSnoEB9eYdZJn36l2nhOoJQ=w226-h226-l90-rj",
+                                      "width": 226
+                                    },
+                                    {
+                                      "height": 544,
+                                      "url": "https://yt3.googleusercontent.com/ai39OP8yUQ16w78j96tLwEswPlTKmfoBe7kPuBX78b2B7inxrnk7N54jSnoEB9eYdZJn36l2nhOoJQ=w544-h544-l90-rj",
+                                      "width": 544
+                                    }
+                                  ]
+                                },
+                                "thumbnailCrop": "MUSIC_THUMBNAIL_CROP_UNSPECIFIED",
+                                "thumbnailScale": "MUSIC_THUMBNAIL_SCALE_ASPECT_FILL"
+                              }
+                            },
+                            "title": {
+                              "runs": [
+                                {
+                                  "navigationEndpoint": {
+                                    "browseEndpoint": {
+                                      "browseEndpointContextSupportedConfigs": {
+                                        "browseEndpointContextMusicConfig": {
+                                          "pageType": "MUSIC_PAGE_TYPE_PLAYLIST"
+                                        }
+                                      },
+                                      "browseId": "VLRDCLAK5uy_lUmSYUAE42YwpZmrRmLS6rBvfeaZ1y_P4",
+                                      "params": "ggMEgAKPAw%3D%3D"
+                                    }
+                                  },
+                                  "text": "Karvaan-e-Ghazal"
+                                }
+                              ]
+                            }
+                          }
+                        }
+                      ],
+                      "header": {
+                        "musicCarouselShelfBasicHeaderRenderer": {
+                          "headerStyle": "MUSIC_CAROUSEL_SHELF_BASIC_HEADER_STYLE_DEFAULT",
+                          "title": {
+                            "runs": [
+                              {
+                                "text": "Ghazal & Sufi Essentials"
+                              }
+                            ]
+                          }
+                        }
+                      },
+                      "itemSize": "COLLECTION_STYLE_ITEM_SIZE_MEDIUM",
+                      "shelfId": "eed3ce33-b649-4bc5-bb1b-d85e77fdcd82"
+                    }
+                  },
+                  {
+                    "musicTastebuilderShelfRenderer": {
+                      "actionButton": {
+                        "buttonRenderer": {
+                          "navigationEndpoint": {
+                            "modalEndpoint": {
+                              "modal": {
+                                "modalWithTitleAndButtonRenderer": {
+                                  "button": {
+                                    "buttonRenderer": {
+                                      "isDisabled": false,
+                                      "navigationEndpoint": {
+                                        "signInEndpoint": {
+                                          "hack": true
+                                        }
+                                      },
+                                      "style": "STYLE_BLUE_TEXT",
+                                      "text": {
+                                        "runs": [
+                                          {
+                                            "text": "Sign in"
+                                          }
+                                        ]
+                                      }
+                                    }
+                                  },
+                                  "content": {
+                                    "runs": [
+                                      {
+                                        "text": "Tell us which artists you like and we'll improve your recommendations"
+                                      }
+                                    ]
+                                  },
+                                  "title": {
+                                    "runs": [
+                                      {
+                                        "text": "Have a favorite?"
+                                      }
+                                    ]
+                                  }
+                                }
+                              }
+                            }
+                          },
+                          "style": "STYLE_PRIMARY",
+                          "text": {
+                            "runs": [
+                              {
+                                "text": "Let's go"
+                              }
+                            ]
+                          }
+                        }
+                      },
+                      "isVisible": true,
+                      "primaryText": {
+                        "runs": [
+                          {
+                            "text": "Tell us which artists you like"
+                          }
+                        ]
+                      },
+                      "secondaryText": {
+                        "runs": [
+                          {
+                            "text": "We'll create an experience just for you"
+                          }
+                        ]
+                      },
+                      "thumbnail": {
+                        "musicTastebuilderShelfThumbnailRenderer": {
+                          "thumbnail": {
+                            "thumbnails": [
+                              {
+                                "height": 76,
+                                "url": "https://www.youtube.com/img/music/tastebuilder/shelf_thumbnail/v6/US_248_X_76.png",
+                                "width": 248
+                              },
+                              {
+                                "height": 114,
+                                "url": "https://www.youtube.com/img/music/tastebuilder/shelf_thumbnail/v6/US_372_X_114.png",
+                                "width": 372
+                              },
+                              {
+                                "height": 152,
+                                "url": "https://www.youtube.com/img/music/tastebuilder/shelf_thumbnail/v6/US_496_X_152.png",
+                                "width": 496
+                              },
+                              {
+                                "height": 228,
+                                "url": "https://www.youtube.com/img/music/tastebuilder/shelf_thumbnail/v6/US_744_X_228.png",
+                                "width": 744
+                              },
+                              {
+                                "height": 304,
+                                "url": "https://www.youtube.com/img/music/tastebuilder/shelf_thumbnail/v6/US_992_X_304.png",
+                                "width": 992
+                              }
+                            ]
+                          }
+                        }
+                      }
+                    }
+                  }
+                ],
+                "continuations": [
+                  {
+                    "nextContinuationData": {
+                      "continuation": "4qmFsgKhAhIMRkVtdXNpY19ob21lGpACQ0FONnh3RkhVRkJ1T0RjelpqVTFaMFJYYjBWQ1EyNDRTMHBJYkRCWU0wSm9XakpXWm1NeU5XaGpTRTV2WWpOU1ptSllWbnBoVjA1bVkwZEdibHBXT1hsYVYyUndZakkxYUdKQ1NXWlNXR2cxVlRKa1ptTXlUbEpVUlVaVldUQmFWRm95ZUVSVlZqaDNUV3c1YkZsdVFsVmxhM1JUWW5odk1sUllWbnBoVjA1RllWaE9hbUl6V214amJteFJXVmRrYkZVeVZubGtiV3hxV2xNeFNGcFlVa2xpTWpGc1ZVZEdibHBSUVVKQlIxWjFRVUZHVmxWM1FVSlZSWE5CUVZGRlJDMXdla2gyVVd0RFEwRlI%3D"
+                    }
+                  }
+                ],
+                "header": {
+                  "chipCloudRenderer": {
+                    "chips": [
+                      {
+                        "chipCloudChipRenderer": {
+                          "isSelected": false,
+                          "navigationEndpoint": {
+                            "browseEndpoint": {
+                              "browseId": "FEmusic_home",
+                              "params": "ggM8SgQIBBADSgQIBxABSgQICRABSgQIDhABSgQICBABSgQIChABSgQIDRABSgQIAxABSgQIBhABSgQIBRAB"
+                            }
+                          },
+                          "onDeselectedCommand": {
+                            "browseEndpoint": {
+                              "browseId": "FEmusic_home",
+                              "params": "ggM8SgQIBBABSgQIBxABSgQICRABSgQIDhABSgQICBABSgQIChABSgQIDRABSgQIAxABSgQIBhABSgQIBRAB"
+                            }
+                          },
+                          "style": {
+                            "styleType": "STYLE_LARGE_TRANSLUCENT_AND_SELECTED_WHITE"
+                          },
+                          "text": {
+                            "runs": [
+                              {
+                                "text": "Workout"
+                              }
+                            ]
+                          }
+                        }
+                      },
+                      {
+                        "chipCloudChipRenderer": {
+                          "isSelected": false,
+                          "navigationEndpoint": {
+                            "browseEndpoint": {
+                              "browseId": "FEmusic_home",
+                              "params": "ggM8SgQIBBABSgQIBxADSgQICRABSgQIDhABSgQICBABSgQIChABSgQIDRABSgQIAxABSgQIBhABSgQIBRAB"
+                            }
+                          },
+                          "onDeselectedCommand": {
+                            "browseEndpoint": {
+                              "browseId": "FEmusic_home",
+                              "params": "ggM8SgQIBBABSgQIBxABSgQICRABSgQIDhABSgQICBABSgQIChABSgQIDRABSgQIAxABSgQIBhABSgQIBRAB"
+                            }
+                          },
+                          "style": {
+                            "styleType": "STYLE_LARGE_TRANSLUCENT_AND_SELECTED_WHITE"
+                          },
+                          "text": {
+                            "runs": [
+                              {
+                                "text": "Relax"
+                              }
+                            ]
+                          }
+                        }
+                      },
+                      {
+                        "chipCloudChipRenderer": {
+                          "isSelected": false,
+                          "navigationEndpoint": {
+                            "browseEndpoint": {
+                              "browseId": "FEmusic_home",
+                              "params": "ggM8SgQIBBABSgQIBxABSgQICRADSgQIDhABSgQICBABSgQIChABSgQIDRABSgQIAxABSgQIBhABSgQIBRAB"
+                            }
+                          },
+                          "onDeselectedCommand": {
+                            "browseEndpoint": {
+                              "browseId": "FEmusic_home",
+                              "params": "ggM8SgQIBBABSgQIBxABSgQICRABSgQIDhABSgQICBABSgQIChABSgQIDRABSgQIAxABSgQIBhABSgQIBRAB"
+                            }
+                          },
+                          "style": {
+                            "styleType": "STYLE_LARGE_TRANSLUCENT_AND_SELECTED_WHITE"
+                          },
+                          "text": {
+                            "runs": [
+                              {
+                                "text": "Energize"
+                              }
+                            ]
+                          }
+                        }
+                      },
+                      {
+                        "chipCloudChipRenderer": {
+                          "isSelected": false,
+                          "navigationEndpoint": {
+                            "browseEndpoint": {
+                              "browseId": "FEmusic_home",
+                              "params": "ggM8SgQIBBABSgQIBxABSgQICRABSgQIDhADSgQICBABSgQIChABSgQIDRABSgQIAxABSgQIBhABSgQIBRAB"
+                            }
+                          },
+                          "onDeselectedCommand": {
+                            "browseEndpoint": {
+                              "browseId": "FEmusic_home",
+                              "params": "ggM8SgQIBBABSgQIBxABSgQICRABSgQIDhABSgQICBABSgQIChABSgQIDRABSgQIAxABSgQIBhABSgQIBRAB"
+                            }
+                          },
+                          "style": {
+                            "styleType": "STYLE_LARGE_TRANSLUCENT_AND_SELECTED_WHITE"
+                          },
+                          "text": {
+                            "runs": [
+                              {
+                                "text": "Party"
+                              }
+                            ]
+                          }
+                        }
+                      },
+                      {
+                        "chipCloudChipRenderer": {
+                          "isSelected": false,
+                          "navigationEndpoint": {
+                            "browseEndpoint": {
+                              "browseId": "FEmusic_home",
+                              "params": "ggM8SgQIBBABSgQIBxABSgQICRABSgQIDhABSgQICBADSgQIChABSgQIDRABSgQIAxABSgQIBhABSgQIBRAB"
+                            }
+                          },
+                          "onDeselectedCommand": {
+                            "browseEndpoint": {
+                              "browseId": "FEmusic_home",
+                              "params": "ggM8SgQIBBABSgQIBxABSgQICRABSgQIDhABSgQICBABSgQIChABSgQIDRABSgQIAxABSgQIBhABSgQIBRAB"
+                            }
+                          },
+                          "style": {
+                            "styleType": "STYLE_LARGE_TRANSLUCENT_AND_SELECTED_WHITE"
+                          },
+                          "text": {
+                            "runs": [
+                              {
+                                "text": "Feel good"
+                              }
+                            ]
+                          }
+                        }
+                      },
+                      {
+                        "chipCloudChipRenderer": {
+                          "isSelected": false,
+                          "navigationEndpoint": {
+                            "browseEndpoint": {
+                              "browseId": "FEmusic_home",
+                              "params": "ggM8SgQIBBABSgQIBxABSgQICRABSgQIDhABSgQICBABSgQIChADSgQIDRABSgQIAxABSgQIBhABSgQIBRAB"
+                            }
+                          },
+                          "onDeselectedCommand": {
+                            "browseEndpoint": {
+                              "browseId": "FEmusic_home",
+                              "params": "ggM8SgQIBBABSgQIBxABSgQICRABSgQIDhABSgQICBABSgQIChABSgQIDRABSgQIAxABSgQIBhABSgQIBRAB"
+                            }
+                          },
+                          "style": {
+                            "styleType": "STYLE_LARGE_TRANSLUCENT_AND_SELECTED_WHITE"
+                          },
+                          "text": {
+                            "runs": [
+                              {
+                                "text": "Sad"
+                              }
+                            ]
+                          }
+                        }
+                      },
+                      {
+                        "chipCloudChipRenderer": {
+                          "isSelected": false,
+                          "navigationEndpoint": {
+                            "browseEndpoint": {
+                              "browseId": "FEmusic_home",
+                              "params": "ggM8SgQIBBABSgQIBxABSgQICRABSgQIDhABSgQICBABSgQIChABSgQIDRADSgQIAxABSgQIBhABSgQIBRAB"
+                            }
+                          },
+                          "onDeselectedCommand": {
+                            "browseEndpoint": {
+                              "browseId": "FEmusic_home",
+                              "params": "ggM8SgQIBBABSgQIBxABSgQICRABSgQIDhABSgQICBABSgQIChABSgQIDRABSgQIAxABSgQIBhABSgQIBRAB"
+                            }
+                          },
+                          "style": {
+                            "styleType": "STYLE_LARGE_TRANSLUCENT_AND_SELECTED_WHITE"
+                          },
+                          "text": {
+                            "runs": [
+                              {
+                                "text": "Romance"
+                              }
+                            ]
+                          }
+                        }
+                      },
+                      {
+                        "chipCloudChipRenderer": {
+                          "isSelected": false,
+                          "navigationEndpoint": {
+                            "browseEndpoint": {
+                              "browseId": "FEmusic_home",
+                              "params": "ggM8SgQIBBABSgQIBxABSgQICRABSgQIDhABSgQICBABSgQIChABSgQIDRABSgQIAxADSgQIBhABSgQIBRAB"
+                            }
+                          },
+                          "onDeselectedCommand": {
+                            "browseEndpoint": {
+                              "browseId": "FEmusic_home",
+                              "params": "ggM8SgQIBBABSgQIBxABSgQICRABSgQIDhABSgQICBABSgQIChABSgQIDRABSgQIAxABSgQIBhABSgQIBRAB"
+                            }
+                          },
+                          "style": {
+                            "styleType": "STYLE_LARGE_TRANSLUCENT_AND_SELECTED_WHITE"
+                          },
+                          "text": {
+                            "runs": [
+                              {
+                                "text": "Commute"
+                              }
+                            ]
+                          }
+                        }
+                      },
+                      {
+                        "chipCloudChipRenderer": {
+                          "isSelected": false,
+                          "navigationEndpoint": {
+                            "browseEndpoint": {
+                              "browseId": "FEmusic_home",
+                              "params": "ggM8SgQIBBABSgQIBxABSgQICRABSgQIDhABSgQICBABSgQIChABSgQIDRABSgQIAxABSgQIBhADSgQIBRAB"
+                            }
+                          },
+                          "onDeselectedCommand": {
+                            "browseEndpoint": {
+                              "browseId": "FEmusic_home",
+                              "params": "ggM8SgQIBBABSgQIBxABSgQICRABSgQIDhABSgQICBABSgQIChABSgQIDRABSgQIAxABSgQIBhABSgQIBRAB"
+                            }
+                          },
+                          "style": {
+                            "styleType": "STYLE_LARGE_TRANSLUCENT_AND_SELECTED_WHITE"
+                          },
+                          "text": {
+                            "runs": [
+                              {
+                                "text": "Focus"
+                              }
+                            ]
+                          }
+                        }
+                      },
+                      {
+                        "chipCloudChipRenderer": {
+                          "isSelected": false,
+                          "navigationEndpoint": {
+                            "browseEndpoint": {
+                              "browseId": "FEmusic_home",
+                              "params": "ggM8SgQIBBABSgQIBxABSgQICRABSgQIDhABSgQICBABSgQIChABSgQIDRABSgQIAxABSgQIBhABSgQIBRAD"
+                            }
+                          },
+                          "onDeselectedCommand": {
+                            "browseEndpoint": {
+                              "browseId": "FEmusic_home",
+                              "params": "ggM8SgQIBBABSgQIBxABSgQICRABSgQIDhABSgQICBABSgQIChABSgQIDRABSgQIAxABSgQIBhABSgQIBRAB"
+                            }
+                          },
+                          "style": {
+                            "styleType": "STYLE_LARGE_TRANSLUCENT_AND_SELECTED_WHITE"
+                          },
+                          "text": {
+                            "runs": [
+                              {
+                                "text": "Sleep"
+                              }
+                            ]
+                          }
+                        }
+                      }
+                    ],
+                    "horizontalScrollable": true
+                  }
+                }
+              }
+            },
+            "endpoint": {
+              "browseEndpoint": {
+                "browseId": "FEmusic_home"
+              }
+            },
+            "icon": {
+              "iconType": "TAB_HOME"
+            },
+            "selected": true,
+            "tabIdentifier": "FEmusic_home",
+            "title": "Home"
+          }
+        }
+      ]
+    }
+  },
+  "maxAgeStoreSeconds": 0
+}

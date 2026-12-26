@@ -1,0 +1,12 @@
+# GitHub's bot: looks once a week for newer versions of the libraries, and
+# opens a pull request for them. Nothing is merged on its own.
+version: 2
+updates:
+  - package-ecosystem: cargo
+    directory: /
+    schedule:
+      interval: weekly
+  - package-ecosystem: gradle
+    directory: /crates/kaiser-app/gen/android
+    schedule:
+      interval: weekly

@@ -1,0 +1,15 @@
+/target
+
+# Never commit account data or raw captures that may carry visitor identifiers.
+cookies*.txt
+.env
+/captures
+
+# Written by tauri-build.
+/crates/kaiser-app/gen/schemas
+
+# Builds to hand out.
+/dist
+
+# Copies kept from before big removals.
+/backup

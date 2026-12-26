@@ -1,0 +1,49 @@
+[package]
+name = "kaiser-app"
+description = "Desktop and mobile app for kaiser-api"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+# The library is what Android loads; the binary is what desktops run.
+[lib]
+name = "kaiser_app_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[[bin]]
+name = "kaiser-app"
+path = "src/main.rs"
+
+[dependencies]
+kaiser-api = { path = "../kaiser-api" }
+# `custom-protocol` serves the embedded files of `ui/`, so plain `cargo run`
+# works without the Tauri command line tool or a dev server.
+tauri = { version = "2", features = ["custom-protocol"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+# `net` is for the local pipe the Discord app listens on, and for the port a
+# sign-in comes back to.
+tokio = { version = "1", features = ["io-util", "macros", "net", "sync", "time"] }
+
+# Desktops only: the icon by the clock, and keeping a second copy of the app from
+# starting.
+[target.'cfg(not(any(target_os = "android", target_os = "ios")))'.dependencies]
+tauri = { version = "2", features = ["tray-icon"] }
+tauri-plugin-single-instance = "2"
+
+# Already there under `reqwest`; named here to set up the certificate check.
+[target.'cfg(target_os = "android")'.dependencies]
+jni = "0.22"
+rustls-platform-verifier = "0.7"
+
+[target."cfg(windows)".dependencies]
+# The same versions Tauri uses, to reach the webview's memory setting.
+webview2-com = "0.39"
+windows-core = "0.62"
+windows-sys = { version = "0.61", features = ["Win32_Foundation", "Win32_Security_Cryptography"] }
+
+[dev-dependencies]
+tokio = { version = "1", features = ["macros", "rt"] }
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }

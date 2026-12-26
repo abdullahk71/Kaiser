@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <!-- The media server should not learn where the request came from. -->
+  <meta name="referrer" content="no-referrer">
+  <title>Kaiser</title>
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <canvas class="backdrop" aria-hidden="true"></canvas>
+  <canvas class="backdrop" aria-hidden="true"></canvas>
+  <header id="top" data-tauri-drag-region>
+    <div class="brand" data-tauri-drag-region><span id="mark"></span><span>Kaiser</span></div>
+    <nav id="nav" aria-label="Sections">
+      <button type="button" data-section="home" data-icon="home" title="Home"><span>Home</span></button>
+      <button type="button" data-section="explore" data-icon="compass" title="Explore"><span>Explore</span></button>
+      <button type="button" data-section="search" data-icon="search" title="Search"><span>Search</span></button>
+      <button type="button" data-section="library" data-icon="library" title="Library"><span>Library</span></button>
+      <button type="button" data-section="import" data-icon="import" title="Import"><span>Import</span></button>
+    </nav>
+    <div class="tools" data-tauri-drag-region>
+      <button id="back" type="button" class="icon" data-icon="back" title="Back" aria-label="Back" disabled></button>
+      <form id="search" autocomplete="off" role="search">
+        <input id="query" type="search" placeholder="Search, or paste a playlist link" aria-label="Search">
+        <ul id="suggestions" hidden></ul>
+      </form>
+      <button id="open-settings" type="button" class="icon" data-icon="settings" title="Settings" aria-label="Settings" aria-haspopup="dialog"></button>
+    </div>
+  </header>
+
+  <main id="content"></main>
+
+  <aside id="panel" hidden aria-label="Up next">
+    <div class="chips">
+      <h2>Up next</h2>
+      <button type="button" id="close-panel" class="icon" data-icon="close" title="Close" aria-label="Close"></button>
+    </div>
+    <div id="queue"></div>
+  </aside>
+
+  <section id="stage" hidden aria-label="Now playing" data-tauri-drag-region>
+    <img id="stage-backdrop" alt="">
+    <button type="button" id="stage-close" class="icon" data-icon="down" title="Close" aria-label="Close"></button>
+    <div class="stage-song">
+      <img id="stage-cover" alt="">
+      <div>
+        <h2 id="stage-title"></h2>
+        <p id="stage-artist"></p>
+      </div>
+    </div>
+    <div id="stage-lyrics"></div>
+  </section>
+
+  <dialog id="settings" aria-label="Settings">
+    <div class="sheet">
+      <div class="side">
+        <label class="find" data-icon="search">
+          <input id="settings-find" type="search" placeholder="Search settings" aria-label="Search settings" autocomplete="off">
+          <kbd>/</kbd>
+        </label>
+        <nav id="settings-kinds" aria-label="Settings sections"></nav>
+      </div>
+      <div class="main">
+        <div class="crumbs">
+          <span>Settings</span><span data-icon="chevron" aria-hidden="true"></span><strong id="settings-here"></strong>
+          <button type="button" id="settings-close" class="icon" data-icon="close" title="Close" aria-label="Close"></button>
+        </div>
+        <div id="settings-pane"></div>
+      </div>
+    </div>
+  </dialog>
+
+  <footer id="player">
+    <div class="now">
+      <img id="cover" alt="" hidden>
+      <div class="titles">
+        <strong id="now-title">Nothing playing</strong>
+        <span id="now-artist"></span>
+      </div>
+      <button id="now-like" type="button" class="icon like" data-icon="heart" title="Like" aria-label="Like" disabled></button>
+      <button id="now-download" type="button" class="icon download" title="Download" aria-label="Download" hidden></button>
+    </div>
+    <div class="transport">
+      <div class="buttons">
+        <button id="shuffle" type="button" class="icon" data-icon="shuffle" title="Shuffle" aria-label="Shuffle"></button>
+        <button id="previous" type="button" class="icon" data-icon="previous" title="Previous" aria-label="Previous"></button>
+        <button id="play" type="button" class="icon primary" data-icon="play" title="Play" aria-label="Play"></button>
+        <button id="next" type="button" class="icon" data-icon="next" title="Next" aria-label="Next"></button>
+        <button id="repeat" type="button" class="icon" data-icon="repeat" title="Repeat" aria-label="Repeat"></button>
+      </div>
+      <div class="progress">
+        <span id="elapsed">0:00</span>
+        <input id="seek" type="range" min="0" max="1000" value="0" aria-label="Seek" disabled>
+        <span id="total">0:00</span>
+      </div>
+    </div>
+    <div class="extras">
+      <button id="open-lyrics" type="button" class="icon" data-icon="lyrics" title="Now playing and lyrics" aria-label="Now playing and lyrics"></button>
+      <button id="open-queue" type="button" class="icon" data-icon="queue" title="Up next" aria-label="Up next"></button>
+      <button id="open-sleep" type="button" class="icon" data-icon="moon" title="Sleep timer" aria-label="Sleep timer" aria-haspopup="menu"></button>
+      <button id="open-output" type="button" class="icon" data-icon="speaker" title="Output device" aria-label="Output device" aria-haspopup="menu"></button>
+      <button id="mute" type="button" class="icon" data-icon="volume" title="Mute" aria-label="Mute"></button>
+      <input id="volume" type="range" min="0" max="100" value="100" aria-label="Volume">
+    </div>
+  </footer>
+
+  <div id="sleep-menu" role="menu" aria-label="Sleep timer" hidden></div>
+  <div id="output-menu" role="menu" aria-label="Output device" hidden></div>
+  <p id="toast" role="status" hidden></p>
+  <audio id="audio" preload="auto"></audio>
+  <audio id="audio-next" preload="auto"></audio>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

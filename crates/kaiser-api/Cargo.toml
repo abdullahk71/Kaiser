@@ -1,0 +1,19 @@
+[package]
+name = "kaiser-api"
+description = "Unofficial, anonymous YouTube Music API client"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+getrandom = "0.4.4"
+reqwest = { version = "0.13.5", features = ["json", "gzip"] }
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"
+sha1 = "0.11.0"
+sha2 = "0.11.3"
+thiserror = "2.0.21"
+tokio = { version = "1.55.0", features = ["macros", "sync", "time"] }
+
+[dev-dependencies]
+tokio = { version = "1.55.0", features = ["macros", "rt"] }

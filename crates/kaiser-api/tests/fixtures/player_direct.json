@@ -1,0 +1,28 @@
+{
+  "playabilityStatus": {
+    "status": "OK"
+  },
+  "streamingData": {
+    "expiresInSeconds": "21540",
+    "adaptiveFormats": [
+      {
+        "itag": 140,
+        "url": "https://example.googlevideo.invalid/videoplayback?expire=1798057101&itag=140&c=VISIONOS",
+        "mimeType": "audio/mp4; codecs=\"mp4a.40.2\"",
+        "bitrate": 131328,
+        "contentLength": "5466181",
+        "audioQuality": "AUDIO_QUALITY_MEDIUM",
+        "approxDurationMs": "337559"
+      },
+      {
+        "itag": 251,
+        "url": "https://example.googlevideo.invalid/videoplayback?expire=1798057101&itag=251&c=VISIONOS",
+        "mimeType": "audio/webm; codecs=\"opus\"",
+        "bitrate": 165002,
+        "contentLength": "6126038",
+        "audioQuality": "AUDIO_QUALITY_MEDIUM",
+        "approxDurationMs": "337581"
+      }
+    ]
+  }
+}
