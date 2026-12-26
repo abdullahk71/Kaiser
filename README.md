@@ -1,268 +1,183 @@
 # Kaiser
 
-YouTube Music ka unofficial API client (Rust), ek chhota CLI aur desktop app.
-Bina sign-in ke sab chalta hai; account jodna optional hai. YouTube is client ko
-support nahi karta; uske badlaav se koi bhi cheez kabhi bhi toot sakti hai.
+An unofficial YouTube Music player for Windows, Android and Linux, written in Rust.
 
-## Zaroorat
+Kaiser works without an account. It talks to YouTube directly, so no other
+program is needed to play music. It is not affiliated with or supported by
+YouTube or Google, and a change on their side can break any part of it.
 
-- Rust (1.100 par banaya aur test kiya)
-- Gaane bajane ke liye kisi doosre program ki zaroorat nahi. `ffplay` sirf CLI ke
-  `play` ke liye.
+## Download
 
-## Desktop app
+Get the latest build from the [Releases](https://github.com/abdullahk71/Kaiser/releases) page.
 
-```powershell
-cargo run -p kaiser-app
-```
+| Platform | File | Notes |
+|---|---|---|
+| Windows 10 and 11 | `Kaiser-<version>-Windows-x64.exe` | Portable, nothing to install |
+| Android 7 and newer | `Kaiser-<version>-Android.apk` | 64-bit phones |
+| Linux (x86_64) | `Kaiser-<version>-Linux-x86_64.AppImage` or `-Linux-amd64.deb` | Built on Ubuntu 22.04 |
 
-Upar navigation, neeche tairta hua player. Kuch na baj raha ho to player chhupa
-rehta hai.
+The Windows file is not signed, so Windows may warn before running it: choose
+**More info**, then **Run anyway**. The app does not update itself.
 
-- **Now playing**: neeche player par (gaane ka naam, cover ya khaali jagah) ya
-  lyrics button par click karein. Bada album cover aur gaane ke saath chalte
-  lyrics. Kisi line par click karne se gaana wahin chala jaata hai. Band karne
-  ke liye `Esc` ya upar ka teer.
+## Features
 
-- **Home**: upar haal ka gaana ("Continue listening"), phir "Jump back in" aur
-  tumhari sunne ki history se bane sections ("More like ...", artists, albums).
-  YouTube ka region wala feed sabse neeche button se khulta hai; jab tak history
-  khali hai, wahi dikhta hai. Cookie wala YouTube Music session connected ho to
-  account ka apna home dikhta hai.
-- **Recommendations** (home, autoplay, explore, search dropdown): sirf album
-  cover wale gaane, kyunki video ke thumbnail mein kuch bhi ho sakta hai. Video
-  se shuru karo to uska asli gaana dhoondh ke milte-julte gaane aate hain.
-  Settings ke *Suggestions* mein *Music videos* on karne se videos bhi aate hain.
-  Home ke card pe cross ("Not interested") gaana, artist ya album hata deta hai.
-- **Explore**: charts (kisi bhi country ke, upar se chunein), top artists, moods
-  aur genres. Home aur moods ka region YouTube aapke IP se leta hai, wo badalta
-  nahi.
-- **Queue** (Up next): gaana hatayein, ya grip pakad ke order badlein
-  (keyboard: `Alt` + ↑↓, `Delete`).
-- **Sleep timer** (player mein chaand): 15 se 60 minute, ya ye gaana khatam hone
-  par.
-- **Output device** (player mein speaker box): kis speaker ya headphone pe baje.
-  Chuna hua device nikal jaye to system default pe, wapas lage to usi pe.
-  Windows device ke naam sirf microphone permission ke saath deta hai, isliye app
-  apne hi page ko wo permission pehli baar menu kholne pe deti hai; mic kabhi
-  khulta nahi.
-- **Offline** (Library mein tab): neeche dekhein.
-- **Band karna**: window band karne pe gaana chalta rehta hai; app ghadi ke paas
-  (tray) se wapas kholein ya *Quit* karein. Window ka size, jagah aur queue agli
-  baar wahi milte hain.
-- **Search**: likhte hi box ke neeche seedhe gaane aur artists aate hain; click
-  ya ↑↓ aur Enter se wahin se chalao. Enter akela poore results kholta hai:
-  All, Songs, Artists, Albums. Playlist kholne ke liye uska
-  music.youtube.com link search box mein paste karein.
-- **Gaane ka menu**: kisi gaane par right-click (phone par dabaye rakhein): like,
-  dislike, hide, playlist me jodna/hatana, library me save, "Listen again" me
-  pin, link copy, download, play next, queue, radio, album, artist aur info.
-  Ye sab sirf is device par hota hai; YouTube account me kuch nahi badalta.
-- **Library**: liked aur saved songs, recently played, albums aur playlists. Ye sirf
-  aapke computer par `%APPDATA%\dev.kaiser.player\` mein `library.json` aur
-  `playlists.json` (imports) mein rehta hai. Test ke liye `KAISER_DATA_DIR` se
-  dusra folder de sakte hain.
-- **Import**: Spotify ya YouTube Music ki playlist laayein (neeche dekhein).
-- **Settings** (upar kone ka icon): popup khulta hai. Baayein
-  search aur sections:
-  - *Playback*: autoplay (queue khatam hone par milte-julte gaane), gaane pehle
-    se tayyar karna (gapless), crossfade (3 se 12 second), wahin se shuru karna,
-    close karne pe tray mein rehna.
-  - *Suggestions*: music videos on/off, aur jo "Not interested" kiya uski list.
-  - *Equalizer*: 10 bands aur presets. On hone par audio app ke andar se hokar
-    aata hai (`stream://`), kyunki YouTube ka media server app ko seedha audio
-    process karne ki ijazat (CORS) nahi deta.
-  - *Lyrics*: gaane ke saath scroll, text ka size.
-  - *YouTube*, *Spotify*: apna account jodna (neeche dekhein).
-  - *Discord*, *Keyboard shortcuts*, *About*.
+- **Search** for songs, artists and albums, with results under the box as you type
+- **Home** built from your own listening history, and **Explore** with charts,
+  moods and genres
+- **Queue** with drag to reorder, radio from any song, and autoplay
+- **Now playing** view with time-synced lyrics
+- **Equalizer** (10 bands), crossfade, gapless playback and a sleep timer
+- **Library**: liked and saved songs, recently played, albums, playlists, and
+  pinned songs
+- **Offline** downloads, by hand or automatically for the songs you play most
+- **Import** playlists from Spotify and YouTube Music
+- **Song menu** on right click (press and hold on a phone): like, dislike, hide,
+  add to a playlist, save, pin, copy link, download, queue, radio, go to album or
+  artist, and song info
+- **Background playback** on Android, and close-to-tray on the desktop
+- **Discord Rich Presence** on the desktop
 
-Look ek hi hai, **Sheesha**: chal rahe gaane ka cover dhundhla karke background
-mein, upar halke transparent panels, aur accent rang cover se. Background har
-gaane pe ek hi baar, ek chhoti 64×64 picture mein banta hai, isliye screen pe
-koi bada live blur nahi chalta (sirf player bar ka). Theme options filhaal hata
-diye gaye hain; purana code `crates/kaiser-app/themes-later/` mein rakha hai.
+Likes, playlists and the rest of the library are kept on your device. They do not
+change anything in a YouTube account.
 
-Video aur playlist ke naamon se emoji screen par hata diye jaate hain (© ® ™
-rehte hain).
+## Platform support
 
-Windows par system ka title bar band hai: minimize, maximize aur close app ke
-apne buttons hain, aur header ki khali jagah se window khiskti hai. Maximize
-button par Windows 11 wala snap menu nahi aata (Win + arrow chalta hai).
+| Platform | State |
+|---|---|
+| Windows | The main platform, tested by hand |
+| Android | Tested in an emulator (Android 9), not yet on a physical phone |
+| Linux | Built and started automatically on GitHub, not yet tested by hand |
 
-Screen ka code `crates/kaiser-app/ui/` mein sada HTML, CSS aur JavaScript hai;
-badlaav ke baad app band karke dobara `cargo run` karein. App chalti rahe to
-build `Access is denied` se fail hota hai, aur window band karna kaafi nahi:
-tray icon pe right click karke *Quit* karein.
+Some things differ between platforms:
 
-## Offline
+- The custom title bar and the choice of output device are Windows only.
+- On Android, if the app is swiped away from recent apps, a background service
+  carries on with the queue. The equalizer, crossfade and autoplay do not apply
+  while it does, and this has so far been checked only with downloaded songs.
+- Some phone makers stop background apps to save battery. Set Kaiser to
+  unrestricted in the phone's battery settings if music stops.
+- On Linux, audio needs the GStreamer "good" and "libav" plugins. The `.deb`
+  asks for them and the AppImage carries them.
 
-- Kisi gaane, album ya playlist pe download button dabayein. Sab **Library →
-  Offline** mein milta hai, aur bina internet ke bajta hai. Internet na ho to app
-  seedha wahin khulti hai.
-- **Sabse zyada sune gaane apne aap download hote hain**: kam se kam 2 baar sune
-  hue, default 25 (Settings → Playback: Off, 10, 25, 50, 100). "Ek baar sunna" =
-  30 second ya chhote gaane ka aadha. List se girne wale auto download hat jaate
-  hain; haath se kiye hue kabhi nahi. Haath se hataya gaana dobara apne aap nahi
-  aata.
-- Files `%APPDATA%\dev.kaiser.player\offline\` mein, lagbhag 3-4 MB per gaana.
-- Lyrics, recommendations aur search ko internet chahiye.
-- **Premium ke bina download karna YouTube ke terms ke khilaaf hai.** Files sirf
-  apne use ke liye rakhein.
+## Offline downloads
 
-## Speed aur memory
+Press the download button on a song, album or playlist. Downloads are listed
+under **Library → Offline** and play without a connection.
 
-- Lambi lists mein sirf screen wali rows draw hoti hain; peeche ke purane pages
-  (8 se zyada), radio ke purane gaane (50 se zyada) aur caches apne aap chhoot
-  jaate hain.
-- Tray mein band karne pe page "hidden" ho jaata hai aur WebView2 se memory
-  chhodne ko kaha jaata hai; gaana aur crossfade chalte rehte hain.
-- Home ke recommendations disk pe 6 ghante tak taaza maane jaate hain, isliye
-  dobara kholne pe turant dikhte hain.
+Songs you have played at least twice are downloaded on their own, 25 by default
+(**Settings → Playback**: off, 10, 25, 50 or 100). Downloads made by hand are
+never removed automatically. A song is roughly 3 to 4 MB.
 
-## Icon
+Downloading without YouTube Premium is against YouTube's terms. Keep the files
+for your own use.
 
-Logo `crates/kaiser-app/ui/js/logo.js` mein shapes ki tarah likha hai. Upar
-kone wala logo aur chalti app ka window icon chal rahe gaane ke rang mein bante
-hain. `.exe` ki apni file ka icon (`crates/kaiser-app/icons/`) build ke waqt
-tay hota hai, isliye wo hamesha asli neele rang mein rehta hai.
+## Importing playlists
 
-## Discord Rich Presence
+Links and files need no sign-in. Use the **Import** page, or the command line.
 
-Gaana chalte waqt aapki Discord profile par "Listening to Kaiser" dikhta hai:
-gaane ka naam, artist, cover, bacha hua time aur do buttons: "YouTube
-Music" aur "Support creator" (ye https://github.com/abdullahk71/Kaiser
-kholta hai). Default mein **band** hai.
+| Source | What is imported |
+|---|---|
+| Public Spotify playlist or album link | The first 100 songs |
+| Public or unlisted YouTube Music playlist link | The whole playlist |
+| Spotify "Download your data" (`Playlist1.json`, `YourLibrary.json`) | Private playlists and liked songs |
+| CSV from playlist export tools or Google Takeout | Whatever the file holds |
 
-**Settings → Discord** mein badal sakte hain (preview ke saath):
+Spotify songs are matched by title, artist and length. A doubtful match is left
+out and listed as not found. Many searches in a row can make YouTube refuse
+requests for a while; the import stops and can be continued later.
 
-- teeno lines apne shabdon mein; `{title}`, `{artist}`, `{album}` gaane se bharte
-  hain
-- heading: Listening to, Playing, Watching ya Competing in
-- member list mein app ka naam, pehli ya doosri line
-- cover, time bar, dono buttons (aur gaane wale ka text) on/off; pause par bhi
-  dikhana
-- naam, artist aur cover pe click se gaana, artist aur album khulta hai (purana
-  Discord ise ignore karta hai)
+The Spotify link import reads Spotify's public embed page. It is not an official
+API, it can stop working, and Spotify's terms do not allow automated reading. The
+file import does not depend on it. File formats and account responses have been
+tested on hand-written samples, not on real exports or accounts.
 
-Bas **Settings → Discord** mein checkbox on karein. Kaiser ki Discord
-Application ID app mein pehle se hai (`ui/js/discord.js`); Discord par jo naam
-dikhta hai wo us application ka naam hai, jo Developer Portal mein badalta hai.
+## Connecting accounts (optional)
 
-- Discord desktop app usi computer par chalti honi chahiye; browser wala Discord
-  kaam nahi karta.
-- Pause karne par status hat jaata hai, jab tak "Keep showing while paused" on
-  na ho.
-- Button sirf dusron ko dikhta hai, aapko apni profile par nahi.
-- Jo bhi aapki Discord activity dekh sakta hai, wo gaane bhi dekhega.
-
-## Account jodna (optional)
-
-Login aapke **default browser** mein hota hai; app password nahi dekhti. Tokens
-is computer par Windows ki encryption (DPAPI) se band `*.secret` files mein
-rehte hain. Linux par ye sada file hai jise sirf aapka user padh sakta hai.
+Sign-in happens in your default browser, and the app never sees your password. On
+Windows, tokens are encrypted with DPAPI. On Linux they are plain files that only
+your user can read.
 
 ### YouTube (Google sign-in)
 
-Google ki official **YouTube Data API**, sirf padhne ki permission. Liked music
-aur playlists **Import** page se copy hoti hain (matching ki zaroorat nahi).
+Uses the official YouTube Data API with read-only access, to copy your liked music
+and playlists.
 
-1. https://console.cloud.google.com par project banayein.
-2. **YouTube Data API v3** enable karein.
-3. OAuth consent screen banayein; publishing status "Testing" mein apna Gmail
-   **Test users** mein jodein.
+1. Create a project at <https://console.cloud.google.com>.
+2. Enable **YouTube Data API v3**.
+3. Set up the OAuth consent screen with publishing status "Testing", and add your
+   own address under **Test users**.
 4. **Create credentials → OAuth client ID → Desktop app**.
-5. Client ID aur client secret Kaiser ke **Settings → YouTube** mein paste karke
-   **Sign in** dabayein.
+5. Paste the client ID and secret into **Settings → YouTube** and press **Sign in**.
 
-- "Testing" project ka sign-in Google 7 din mein khatam kar deta hai; dobara
-  Sign in karein.
-- Google "unverified app" ki chetavani dikha sakta hai (aapka apna project hai).
-- Din ki quota 10,000 units hai; 50 gaane par 1-2 unit lagte hain.
-- "Liked music" matlab wo liked videos jinki category Music hai.
+A project in "Testing" is signed out after 7 days.
 
-### YouTube Music ka poora session (cookies)
+### YouTube Music session (cookies)
 
-Apna home, radio aur private playlists app ke andar chahiye to iska koi official
-raasta nahi hai. Settings se music.youtube.com browser mein kholein, F12 →
-Network → koi `youtubei` request → `Cookie` header copy karke paste karein.
+There is no official way to show your own home page and private playlists. From
+Settings, open music.youtube.com in the browser, then in the developer tools copy
+the `Cookie` header of any `youtubei` request and paste it into Kaiser.
 
-**Ye YouTube ke terms ke khilaf hai** aur account par rok lag sakti hai; doosra
-account behtar hai. Ye cookies aapke poore Google session ke barabar hain, inhe
-kisi ko na dein. Ye sirf music.youtube.com ko jaati hain; audio bina account ke
-hi aata hai.
+This is against YouTube's terms and may get the account restricted, so use a
+spare one. These cookies give full access to your Google session: never share
+them. They are sent only to music.youtube.com, and audio is still fetched without
+the account.
 
 ### Spotify
 
-1. https://developer.spotify.com/dashboard par app banayein (Web API). Spotify ke
-   abhi ke niyam mein app banane wale ko **Premium** chahiye, aur app ko maalik
-   aur 5 aur log hi use kar sakte hain.
-2. Redirect URI mein bilkul yahi jodein: `http://127.0.0.1:8898/callback`
-3. Client ID **Settings → Spotify** mein paste karke **Connect** dabayein.
-4. **Import** page par apni playlists aur Liked songs se chunein.
+1. Create an app at <https://developer.spotify.com/dashboard> (Web API). Spotify
+   currently requires the owner to have Premium.
+2. Add `http://127.0.0.1:8898/callback` as a redirect URI.
+3. Paste the client ID into **Settings → Spotify** and press **Connect**.
 
-## Import
+## Discord Rich Presence
 
-Link aur file ke liye sign-in nahi chahiye. App mein **Import** page, ya CLI se:
+Off by default. Turn it on under **Settings → Discord** to show the current song,
+artist, cover and time on your profile, with two buttons: **YouTube Music** and
+**Support creator**. The text of each line and most parts can be changed there.
 
-```powershell
-cargo run -p kaiser-cli -- import "https://open.spotify.com/playlist/<id>"
-cargo run -p kaiser-cli -- import Playlist1.json --limit 20
+It needs the Discord desktop app on the same computer. Anyone who can see your
+activity can see what you are listening to.
+
+## Where your data is
+
+| | Folder |
+|---|---|
+| Windows | `%APPDATA%\dev.kaiser.player\` |
+| Linux | `~/.local/share/dev.kaiser.player/` |
+| Android | The app's private storage |
+
+The library is in `library.json`, imported playlists in `playlists.json` and
+downloads in `offline/`. Set `KAISER_DATA_DIR` to use another folder.
+
+## Building from source
+
+A recent stable Rust is needed.
+
+```sh
+cargo run -p kaiser-app     # the desktop app
+cargo test --workspace
+cargo clippy --workspace --all-targets
 ```
 
-| Source | Kya milta hai |
-|---|---|
-| Spotify playlist/album link (public) | sirf pehle 100 gaane |
-| YouTube Music playlist link (public/unlisted) | poori playlist, exact gaane |
-| Spotify "Download your data" (`Playlist1.json`, `YourLibrary.json`) | private playlists aur liked songs |
-| CSV (playlist exporter tools, Google Takeout) | jo file mein ho |
+The interface is plain HTML, CSS and JavaScript in `crates/kaiser-app/ui/`, built
+into the program. On Windows, quit the app from the tray before building again,
+or the build fails with `Access is denied`.
 
-- Spotify ke gaane naam, artist aur length se match hote hain. Shak ho to gaana
-  chhod diya jaata hai aur "not found" mein dikhta hai.
-- Pehle 60 gaane lagbhag ek per second, phir har 3 second par ek. App mein mil
-  chuke gaane `matches.json` mein yaad rehte hain, dobara search nahi hote.
-  Bahut zyada searches par YouTube thodi der ke liye
-  rok deta hai (HTTP 403/429); tab import ruk jaata hai aur baad mein
-  **Continue** kar sakte hain.
-- Spotify link wala raasta unke public embed page ko padhta hai. Ye official API
-  nahi hai, kabhi bhi toot sakta hai, aur Spotify ke terms automated reading
-  mana karte hain. File wala raasta is par nirbhar nahi.
-- File formats aur account wale responses abhi hamare likhe hue namoonon par
-  test hue hain, asli export files ya asli accounts par nahi.
+**Linux** also needs the Tauri system libraries. See
+[`.github/workflows/linux.yml`](.github/workflows/linux.yml) for the exact list.
 
-## Platforms
+**Android** needs JDK 17, the Android SDK and NDK, and the Tauri command line
+tool. In `crates/kaiser-app`:
 
-| Platform | Haalat |
-|---|---|
-| Windows | chalta hai aur test kiya gaya hai |
-| Linux | code ka dhaancha tayyar hai, **build aur test nahi kiya** |
-| Android | APK banta hai; LDPlayer (Android 9) par gaana, background playback, download aur bina internet playback chalta dekha, **asli phone par test nahi kiya** |
+```sh
+cargo tauri android build --apk --target aarch64 x86_64
+```
 
-- Android par bhi wahi stream request chalti hai, kisi bahar ke program ke bina.
-  HTTPS ke liye app shuru hote hi phone ka certificate checker Rust ko dena
-  padta hai (`MainActivity.trustPhone`), warna koi request nahi jaati.
-- Abhi APK sirf 64-bit ke liye banta hai (`aarch64` phone, `x86_64` emulator).
-- Screen band ho ya doosri app khuli ho, gaana chalta rahe, iske liye
-  `PlaybackService` (foreground service) hai. Wo notification aur lock screen
-  par gaana aur previous/play/next buttons dikhata hai. Gaana page hi bajata
-  hai (`ui/js/phone.js` app ko batata hai kya chal raha hai), isliye equalizer
-  aur crossfade waise hi chalte hain.
-- App ko recent apps se hata do to page aur app ka process dono khatam ho jate
-  hain (Tauri aakhri window jaate hi exit karta hai). Isliye tab
-  `CarryOnService` alag process (`:player`) mein wahi queue Android ke
-  `MediaPlayer` se aage bajata hai, aur app dobara kholne par page wahi se
-  wapas le leta hai. Us dauraan equalizer, crossfade, autoplay radio aur
-  "recently played" nahi chalte; queue khatam hone par gaana ruk jata hai.
-  Downloaded gaane par ye chalta dekha hai, **YouTube se seedhe stream hone
-  wale gaane par abhi test nahi hua** (test ke waqt connection block tha).
-- Kuch phones (Xiaomi, Oppo, Vivo wagera) battery bachane ke liye phir bhi app
-  band kar sakte hain; tab phone ki battery settings mein Kaiser ko "no
-  restrictions" do.
-- Linux par WebKitGTK ko AAC bajane ke liye GStreamer plugins chahiye.
-- Phone jaisi chaudai ka layout (neeche tabs) pehle se hai.
+The result is unsigned. Sign it with your own key using `apksigner`.
 
-## Commands
+## Command line tool
 
-```powershell
+```sh
 cargo run -p kaiser-cli -- search songs "daft punk" --pages 2
 cargo run -p kaiser-cli -- search artists "daft punk"
 cargo run -p kaiser-cli -- search albums "daft punk"
@@ -273,105 +188,80 @@ cargo run -p kaiser-cli -- playlist PL979721712CED57BB --pages 2
 cargo run -p kaiser-cli -- radio khnokW3Mw24
 cargo run -p kaiser-cli -- lyrics khnokW3Mw24
 cargo run -p kaiser-cli -- url khnokW3Mw24
-cargo run -p kaiser-cli -- play khnokW3Mw24
+cargo run -p kaiser-cli -- play khnokW3Mw24      # needs ffplay
+cargo run -p kaiser-cli -- import "https://open.spotify.com/playlist/<id>"
 ```
 
-- `--json` kisi bhi command ke saath poora data deta hai.
-- Terminal mein non-English naam kharab dikhein to pehle `chcp 65001` chalayein.
+Add `--json` to any command for the full data.
 
-## Stream URL
+## How playback works
 
-Stream URL hamari apni request se aata hai: pehle visitor id, phir `/player`
-request YouTube ke visionOS app ke naam se. Visitor id do tareekon se milti hai
-jo ek doosre par nirbhar nahi: youtube.com ka home page (cookies ke saath), ya
-YouTube Music ko ek chhoti si request (bina page, bina cookies). Ek rok de ya
-shak kare to doosra.
-Jo URL milta hai wo seedha bajta hai: na player JavaScript chalana padta hai, na
-PO token. App mein aam taur pe 0.3 second ke aas paas.
+Kaiser asks YouTube for a visitor ID, then requests the song as YouTube's
+visionOS app does. The address that comes back plays directly, without running
+player JavaScript or making a token.
 
-- Home page Chrome ke naam se khulta hai; Firefox se kholne par lagbhag har
-  chauthi URL kat jaati thi.
-- Har URL ka aakhri byte maang kar jaancha jaata hai. YouTube kuch visitors ko
-  shuru ka hissa hi deta hai ya "not a bot" poochta hai, aur ye har gaane pe
-  nahi, **visitor pe** tay hota hai. Isliye aisa hote hi naya visitor (4 koshish
-  tak). Jawab 10 second mein na aaye to wahi dobara. Jo gaana hata diya gaya ho ya
-  age restricted ho, uske liye dobara nahi.
-- Jo visitor gaana de de, wo `visitor.json` mein 24 ghante tak rakha jaata hai,
-  taaki agli baar app kholne pe wahi chale.
-- Ek visitor sab gaanon ke liye rakha jaata hai. **Naye visitor baar-baar lana hi
-  wo cheez hai jisse Google network pe rok lagata hai** (`google.com/sorry`),
-  isliye ek minute mein 5 se zyada nahi, rok lagne pe 2 minute koi naya nahi,
-  aur shak wala visitor tab tak rehta hai jab tak naya mil na jaye.
-- Request mein kya jaata hai (client ka naam, version, device), ye yt-dlp ka
-  network traffic dekh kar samjha gaya tha; code apna hai.
-- **Ye ek hi raasta hai.** Dec 2026 mein Android VR, iOS, Android aur TV wali
-  pehchaan bhi naapi, kisi ne poori file nahi di. YouTube ne visionOS wali band ki
-  to gaane tab tak nahi bajenge jab tak naya raasta na banayein.
+- YouTube decides per visitor whether to serve a whole song. Each address is
+  checked, and a new visitor is tried if it is cut short.
+- Asking for new visitors too often gets a network blocked, so no more than five
+  are requested a minute, and one that works is kept for 24 hours.
+- **This is the only way songs are fetched.** If YouTube closes it, playback stops
+  until another is written.
 
-`scripts/test_direct.ps1` alag-alag gaanon ka URL maang kar ginta hai ki kitne
-chale. Har gaane pe naya visitor banta hai, isliye ginti chhoti rakhein.
+Time-synced lyrics come from the request the Android app makes. Where there are
+none, plain text is shown.
 
-## Lyrics
+## Project layout
 
-Web player sirf sada text deta hai. Har line ka time YouTube Music ki Android
-app wali request se aata hai, isliye lyrics ke liye wahi ek request mobile
-client ke naam se jaati hai. Wo na mile to sada text dikhta hai, jo gaane ke
-saath scroll nahi hota.
-
-## Code ka layout
-
-| Jagah | Kaam |
+| Path | Contents |
 |---|---|
-| `crates/kaiser-api/src/request/` | request banana aur bhejna |
-| `crates/kaiser-api/src/parse/` | JSON aur HTML padhna; network nahi |
-| `crates/kaiser-api/src/stream/` | stream URL, visitor aur cache |
-| `crates/kaiser-api/src/client.rs` | in sab ko jodta hai |
-| `crates/kaiser-api/src/*account.rs`, `oauth.rs` | connected accounts |
-| `crates/kaiser-api/src/model.rs` | public types |
-| `crates/kaiser-api/src/library.rs` | likes, recent aur saved cheezein |
-| `crates/kaiser-api/src/offline.rs` | download kiye gaane aur sunne ki ginti |
-| `crates/kaiser-api/tests/fixtures/` | asli responses, identifiers hataye hue |
-| `crates/kaiser-cli/` | CLI |
-| `crates/kaiser-app/` | app (Tauri); `ui/js/api.js` hi Rust se baat karta hai |
+| `crates/kaiser-api/src/request/` | Building and sending requests |
+| `crates/kaiser-api/src/parse/` | Reading JSON and HTML, with no network |
+| `crates/kaiser-api/src/stream/` | Stream addresses, visitors and cache |
+| `crates/kaiser-api/src/client.rs` | The client that joins them |
+| `crates/kaiser-api/src/library.rs`, `offline.rs` | The library and downloads |
+| `crates/kaiser-api/tests/fixtures/` | Real responses with identifiers removed |
+| `crates/kaiser-cli/` | Command line tool |
+| `crates/kaiser-app/` | The app (Tauri) |
 
-## YouTube ne kuch badla to
+## When YouTube changes something
 
-1. Error `could not read the response` hai to naya response capture karein:
+For a `could not read the response` error, capture a fresh response and fix the
+parser until the tests pass:
 
-   ```powershell
-   cargo run -p kaiser-cli -- capture songs "daft punk" --out crates/kaiser-api/tests/fixtures/search_songs.json
-   ```
+```sh
+cargo run -p kaiser-cli -- capture songs "daft punk" --out crates/kaiser-api/tests/fixtures/search_songs.json
+cargo test
+```
 
-   Kinds: `songs`, `artists`, `albums`, `album`, `artist`, `playlist`, `player`,
-   `radio`, `suggestions`, `feed` (`FEmusic_home` jaisi id; mood page ke liye
-   `id:params`). Agle page ke liye `--next-page`.
-2. `cargo test` chalayein. Jo test fail ho, wahi `parse/` ki file theek karni hai.
-   Kuch tests saved values (naam, ginti) check karte hain, jo naye capture mein
-   badal sakti hain.
-3. Gaane na bajein par baaki sab chale, to `request/device.rs` ki client
-   pehchaan (version, device) purani ho gayi hogi.
+Kinds are `songs`, `artists`, `albums`, `album`, `artist`, `playlist`, `player`,
+`radio`, `suggestions` and `feed`. If songs do not play while everything else
+works, the client identity in `request/device.rs` is probably out of date.
 
-Fixtures commit karne se pehle ek baar dekh lein. `capture` IP, visitor ID aur
-session tokens hatata hai, lekin YouTube naye field jod sakta hai. Lyrics ke
-responses save na karein, wo copyrighted text hai.
+`capture` removes IP addresses, visitor IDs and session tokens, but check the file
+before committing it, as YouTube can add new fields. Do not save lyrics, which are
+copyrighted.
 
-## Abhi shaamil nahi
+## Making a release
 
-Premium aur app ka installer.
+1. Raise `version` in `Cargo.toml` and `crates/kaiser-app/tauri.conf.json`.
+2. Build the Windows and Android files.
+3. Draft a release on GitHub with a new tag such as `v0.2.0`, attach the two files
+   and publish it. The tag starts the Linux build, which adds its packages to the
+   same release.
 
-## Licenses
+Android only installs an update signed with the same key as the app it replaces,
+so keep that key and a backup of it.
 
-Direct libraries: reqwest, serde, serde_json, thiserror, clap (MIT OR
-Apache-2.0), sha1, sha2, getrandom (MIT OR Apache-2.0) aur tokio (MIT). Unki dependencies bhi permissive hain (MIT,
-Apache-2.0, BSD, ISC, Zlib, Unicode-3.0).
+## Third-party libraries
 
-App: tauri, tauri-build aur windows-sys (MIT OR Apache-2.0). Inki dependencies mein paanch
-MPL-2.0 crates hain (cssparser, cssparser-macros, selectors, dtoa-short,
-option-ext); unhe badle bina use karne par hamare code par asar nahi padta.
-Tray icon ke liye tray-icon aur muda (MIT OR Apache-2.0), aur app ki doosri copy
-rokne ke liye tauri-plugin-single-instance (MIT OR Apache-2.0; Linux par saath
-mein zbus, MIT). Windows par webview ki settings ke liye webview2-com (MIT) aur
-windows-core (MIT OR Apache-2.0). Window Microsoft WebView2 mein chalti hai.
+The API library uses reqwest, serde, serde_json, thiserror, sha1, sha2,
+getrandom (MIT or Apache-2.0) and tokio (MIT); the command line tool adds clap
+(MIT or Apache-2.0). The app uses Tauri and its single-instance plugin,
+tray-icon, windows-sys, windows-core (MIT or Apache-2.0) and webview2-com (MIT).
+Their own dependencies are under permissive licenses, apart from five MPL-2.0
+crates used unchanged (cssparser, cssparser-macros, selectors, dtoa-short,
+option-ext). The Android app uses AndroidX and Material Components (Apache-2.0).
 
-CLI ka `play` alag se installed `ffplay` (FFmpeg) chalata hai; wo app ke saath
-nahi aata.
+## License
+
+No license has been chosen yet, so all rights are reserved.
