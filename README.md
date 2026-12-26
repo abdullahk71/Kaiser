@@ -306,8 +306,13 @@ getrandom (MIT or Apache-2.0) and tokio (MIT); the command line tool adds clap
 tray-icon, windows-sys, windows-core (MIT or Apache-2.0) and webview2-com (MIT).
 Their own dependencies are under permissive licenses, apart from five MPL-2.0
 crates used unchanged (cssparser, cssparser-macros, selectors, dtoa-short,
-option-ext). The Android app uses AndroidX and Material Components (Apache-2.0).
+option-ext). The iPhone app also names objc2 and objc2-foundation (MIT). The
+Android app uses AndroidX and Material Components (Apache-2.0).
 
 ## License
 
-No license has been chosen yet, so all rights are reserved.
+Copyright (C) 2026 abdullahk71.
+
+Kaiser is free software under the [GNU General Public License, version 3](LICENSE).
+You may use, change and share it; a version you pass on must come with its source
+under the same license. It comes with no warranty.

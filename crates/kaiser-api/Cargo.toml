@@ -4,6 +4,7 @@ description = "Unofficial, anonymous YouTube Music API client"
 version.workspace = true
 edition.workspace = true
 publish.workspace = true
+license.workspace = true
 
 [dependencies]
 getrandom = "0.4.4"

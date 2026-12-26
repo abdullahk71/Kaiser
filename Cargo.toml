@@ -6,6 +6,7 @@ members = ["crates/kaiser-api", "crates/kaiser-cli", "crates/kaiser-app"]
 version = "0.1.0"
 edition = "2024"
 publish = false
+license = "GPL-3.0-only"
 
 [profile.release]
 lto = true
