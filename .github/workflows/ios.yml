@@ -60,6 +60,14 @@ jobs:
           xcrun simctl launch "$phone" dev.kaiser.player
           sleep 45
           xcrun simctl io "$phone" screenshot "$GITHUB_WORKSPACE/screen.png"
+          xcrun simctl shutdown "$phone"
+          tablet=$(xcrun simctl list devices available | grep -m1 'iPad' | grep -oE '[0-9A-F-]{36}')
+          xcrun simctl boot "$tablet"
+          xcrun simctl bootstatus "$tablet"
+          xcrun simctl install "$tablet" "$app"
+          xcrun simctl launch "$tablet" dev.kaiser.player
+          sleep 45
+          xcrun simctl io "$tablet" screenshot "$GITHUB_WORKSPACE/screen-ipad.png"
 
       - uses: actions/upload-artifact@v5
         if: always()
@@ -68,6 +76,7 @@ jobs:
           path: |
             out/
             screen.png
+            screen-ipad.png
 
       - name: Add to the release
         if: github.ref_type == 'tag'

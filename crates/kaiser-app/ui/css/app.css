@@ -1045,6 +1045,12 @@ input[type=range]:disabled { cursor: default; opacity: .5; }
   html.phone #stage > #stage-close { top: calc(16px + env(safe-area-inset-top)); }
 }
 @supports (-webkit-touch-callout: none) {
+  @media (min-width: 641px) {
+    /* An iPad has the computer's layout, with a bar along the bottom to clear. */
+    html.phone #player { bottom: calc(10px + env(safe-area-inset-bottom)); }
+  }
+}
+@supports (-webkit-touch-callout: none) {
   @media (max-width: 640px) {
     html.phone { --dock-space: calc(222px + env(safe-area-inset-bottom)); }
     html.phone body.idle { --dock-space: calc(76px + env(safe-area-inset-bottom)); }

@@ -1,7 +1,7 @@
 // The menu of a song, opened by right click, or by holding it on a phone. It
 // belongs to any element that carries the song, or one around it.
 import { toggleDownload } from "./cards.js";
-import { $, clock, el, icon, join, names, phone, picture, toast } from "./dom.js";
+import { $, clock, el, icon, ios, join, names, phone, picture, toast } from "./dom.js";
 import { library } from "./library.js";
 import { offline } from "./offline.js";
 import * as playback from "./player.js";
@@ -255,7 +255,7 @@ document.addEventListener("contextmenu", (event) => {
 });
 
 // iOS does not turn a long press into "contextmenu", as Android does.
-if (/iPhone|iPad/.test(navigator.userAgent)) {
+if (ios) {
   let timer = 0;
   let held = false;
   let start;

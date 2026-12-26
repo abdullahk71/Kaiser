@@ -100,7 +100,10 @@ export function button(label, action, { iconName, className = "" } = {}) {
 }
 
 // A touch screen held in the hand: no tray, no keyboard, nothing to hover with.
-export const phone = /Android|iPhone|iPad/.test(navigator.userAgent);
+// An iPad says it is a Mac, though one with a touch screen.
+export const ios = /iPhone|iPad/.test(navigator.userAgent)
+  || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
+export const phone = ios || /Android/.test(navigator.userAgent);
 export const names = (artists) => artists.map((a) => a.name).join(", ");
 export const join = (...parts) => parts.filter(Boolean).join(" • ");
 
