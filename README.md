@@ -12,12 +12,13 @@ Get the latest build from the [Releases](https://github.com/abdullahk71/Kaiser/r
 
 | Platform | File | Notes |
 |---|---|---|
-| Windows 10 and 11 | `Kaiser-<version>-Windows-x64.exe` | Portable, nothing to install |
+| Windows 10 and 11 | `Kaiser-<version>-Windows-x64-Setup.exe` | Installer, for your user only |
+| Windows, without installing | `Kaiser-<version>-Windows-x64-Portable.exe` | Runs as it is |
 | Android 7 and newer | `Kaiser-<version>-Android.apk` | 64-bit phones |
 | iPhone, iOS 15 and newer | `Kaiser-<version>-iOS.ipa` | Unsigned, see [Installing on iPhone](#installing-on-iphone) |
 | Linux (x86_64) | `Kaiser-<version>-Linux-x86_64.AppImage` or `-Linux-amd64.deb` | Built on Ubuntu 22.04 |
 
-The Windows file is not signed, so Windows may warn before running it: choose
+The Windows files are not signed, so Windows may warn before running them: choose
 **More info**, then **Run anyway**. The app does not update itself.
 
 ## Installing on iPhone
@@ -290,8 +291,9 @@ copyrighted.
 ## Making a release
 
 1. Raise `version` in `Cargo.toml` and `crates/kaiser-app/tauri.conf.json`.
-2. Build the Windows and Android files.
-3. Draft a release on GitHub with a new tag such as `v0.2.0`, attach the two files
+2. Build the Windows files (`cargo tauri build` in `crates/kaiser-app` makes the
+   installer and the program in it) and the Android file.
+3. Draft a release on GitHub with a new tag such as `v0.2.0`, attach those files
    and publish it. The tag starts the Linux and iPhone builds, which add their
    files to the same release.
 

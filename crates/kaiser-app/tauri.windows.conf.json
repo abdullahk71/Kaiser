@@ -1,4 +1,15 @@
 {
+  "mainBinaryName": "Kaiser",
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"],
+    "icon": ["icons/icon.png", "icons/icon.ico"],
+    "publisher": "abdullahk71",
+    "shortDescription": "An unofficial YouTube Music player",
+    "windows": {
+      "nsis": { "installMode": "currentUser", "installerIcon": "icons/icon.ico" }
+    }
+  },
   "app": {
     "windows": [
       {
