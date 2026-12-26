@@ -1,5 +1,6 @@
 {
   "productName": "Kaiser",
+  "version": "0.1.0",
   "identifier": "dev.kaiser.player",
   "build": { "frontendDist": "ui" },
   "app": {
