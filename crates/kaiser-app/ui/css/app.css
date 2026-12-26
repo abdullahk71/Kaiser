@@ -177,6 +177,7 @@ svg.solid { fill: currentColor; stroke-width: 1; }
   padding: 8px;
   list-style: none;
   background: var(--pane);
+  -webkit-backdrop-filter: blur(32px) saturate(1.7);
   backdrop-filter: var(--frost);
   border: 1px solid var(--edge-line);
   border-radius: 16px;
@@ -455,6 +456,7 @@ section:hover .arrows, .arrows:focus-within { opacity: 1; }
   border-radius: 22px;
   box-shadow: 0 28px 70px rgb(0 0 0 / .55);
   background: var(--pane);
+  -webkit-backdrop-filter: blur(40px) saturate(1.8);
   backdrop-filter: blur(40px) saturate(1.8);
   color: var(--text);
   overflow: hidden;
@@ -523,6 +525,7 @@ select.field option { background: var(--pop); color: var(--text); }
     border: 1px solid var(--edge-line);
     border-radius: 16px;
     background: var(--pane);
+    -webkit-backdrop-filter: blur(32px) saturate(1.7);
     backdrop-filter: var(--frost);
     box-shadow: 0 24px 60px rgb(0 0 0 / .5);
     color: var(--text);
@@ -581,6 +584,7 @@ kbd svg { display: block; width: 14px; height: 18px; margin: 0 auto; }
   border: 1px solid var(--edge-line);
   border-radius: 20px;
   background: var(--pane);
+  -webkit-backdrop-filter: blur(32px) saturate(1.7);
   backdrop-filter: var(--frost);
   box-shadow: 0 24px 60px rgb(0 0 0 / .5);
 }
@@ -613,6 +617,7 @@ kbd svg { display: block; width: 14px; height: 18px; margin: 0 auto; }
   padding: 8px;
   border-radius: 16px;
   background: var(--pane);
+  -webkit-backdrop-filter: blur(32px) saturate(1.7);
   backdrop-filter: var(--frost);
   color: var(--text);
   border: 1px solid var(--edge-line);
@@ -640,6 +645,7 @@ kbd svg { display: block; width: 14px; height: 18px; margin: 0 auto; }
   border: 1px solid var(--edge-line);
   border-radius: 16px;
   background: var(--pane);
+  -webkit-backdrop-filter: blur(32px) saturate(1.7);
   backdrop-filter: var(--frost);
   box-shadow: 0 24px 60px rgb(0 0 0 / .5);
   outline: none;
@@ -662,6 +668,7 @@ html.phone #song-menu button, html.phone #song-menu form { min-height: 44px; }
   border: 1px solid var(--edge-line);
   border-radius: 20px;
   background: var(--pane);
+  -webkit-backdrop-filter: blur(40px) saturate(1.8);
   backdrop-filter: blur(40px) saturate(1.8);
   box-shadow: 0 28px 70px rgb(0 0 0 / .55);
   color: var(--text);
@@ -789,6 +796,7 @@ body[data-lyrics=large] #stage-lyrics { font-size: clamp(28px, 3.5vw, 50px); }
   border-radius: 44px;
   border: 1px solid var(--edge-line);
   background: var(--dock);
+  -webkit-backdrop-filter: blur(28px) saturate(1.5);
   backdrop-filter: blur(28px) saturate(1.5);
   box-shadow: 0 10px 30px rgb(0 0 0 / .25);
 }
@@ -847,6 +855,7 @@ input[type=range]:disabled { cursor: default; opacity: .5; }
   max-width: min(560px, 90vw);
   padding: 12px 18px;
   background: var(--pane);
+  -webkit-backdrop-filter: blur(32px) saturate(1.7);
   backdrop-filter: var(--frost);
   border: 1px solid var(--edge-line);
   box-shadow: 0 24px 60px rgb(0 0 0 / .5);
@@ -1022,4 +1031,23 @@ input[type=range]:disabled { cursor: default; opacity: .5; }
 
 @media (prefers-reduced-motion: reduce) {
   * { animation: none !important; transition: none !important; }
+}
+
+/* ---- iPhone ------------------------------------------------------------ */
+/* The page reaches under the notch and the bar along the bottom there; on
+   Android the window is already held clear of both. */
+@supports (-webkit-touch-callout: none) {
+  .phone * { -webkit-touch-callout: none; }
+  /* iOS zooms the whole page on to a box with smaller text than this. */
+  .phone input:not([type=range]) { font-size: 16px; }
+  html.phone #top { padding-top: calc(10px + env(safe-area-inset-top)); }
+  html.phone #stage { padding-top: calc(64px + env(safe-area-inset-top)); }
+  html.phone #stage > #stage-close { top: calc(16px + env(safe-area-inset-top)); }
+}
+@supports (-webkit-touch-callout: none) {
+  @media (max-width: 640px) {
+    html.phone { --dock-space: calc(222px + env(safe-area-inset-bottom)); }
+    html.phone body.idle { --dock-space: calc(76px + env(safe-area-inset-bottom)); }
+    html.phone #panel { top: calc(72px + env(safe-area-inset-top)); }
+  }
 }

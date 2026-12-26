@@ -36,6 +36,11 @@ tauri-plugin-single-instance = "2"
 jni = "0.22"
 rustls-platform-verifier = "0.7"
 
+# Already there under Tauri; named here to say that the app plays music.
+[target.'cfg(target_os = "ios")'.dependencies]
+objc2 = "0.6"
+objc2-foundation = "0.3"
+
 [target."cfg(windows)".dependencies]
 # The same versions Tauri uses, to reach the webview's memory setting.
 webview2-com = "0.39"

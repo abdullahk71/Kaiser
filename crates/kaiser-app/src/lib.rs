@@ -7,6 +7,8 @@ mod audio;
 mod commands;
 mod discord;
 mod google;
+#[cfg(target_os = "ios")]
+mod ios;
 mod linked;
 mod loopback;
 mod outputs;
@@ -93,6 +95,8 @@ pub fn run() {
                 .keep_visitor_in(directory.join("visitor.json"));
             #[cfg(target_os = "android")]
             android::remember(app.handle(), &directory);
+            #[cfg(target_os = "ios")]
+            ios::play_as_music();
             let vault = Arc::new(vault::Vault::new(directory.clone()));
             app.manage(spotify::Spotify::new(vault.clone()));
             app.manage(google::Google::new(vault.clone()));

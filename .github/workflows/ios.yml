@@ -1,0 +1,76 @@
+name: iPhone
+
+# Builds an unsigned IPA, to be signed by whoever installs it (see README). A
+# Mac is needed for this, so it is done here.
+on:
+  workflow_dispatch:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  ipa:
+    runs-on: macos-15
+    timeout-minutes: 60
+    defaults:
+      run:
+        working-directory: crates/kaiser-app
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Rust and the Tauri command line tool
+        run: |
+          rustup toolchain install stable --profile minimal
+          rustup default stable
+          rustup target add aarch64-apple-ios aarch64-apple-ios-sim
+          curl -sSfL -o "$RUNNER_TEMP/cli.zip" https://github.com/tauri-apps/tauri/releases/download/tauri-cli-v2.13.1/cargo-tauri-aarch64-apple-darwin.zip
+          unzip -o "$RUNNER_TEMP/cli.zip" -d "$HOME/.cargo/bin"
+
+      - name: Xcode project and icons
+        run: |
+          cargo tauri ios init --ci
+          cargo tauri icon icons/icon.png --ios-color "#101218"
+
+      - name: App for iPhone
+        run: |
+          cargo tauri ios build --target aarch64 --no-sign
+          version=$(jq -r .version tauri.conf.json)
+          ipa=$(find gen/apple/build -name '*.ipa' | head -1)
+          mkdir -p "$GITHUB_WORKSPACE/out"
+          cp "$ipa" "$GITHUB_WORKSPACE/out/Kaiser-$version-iOS.ipa"
+          unzip -o -q "$ipa" -d "$RUNNER_TEMP/ipa"
+          plist=$(find "$RUNNER_TEMP/ipa/Payload" -maxdepth 2 -name Info.plist | head -1)
+          # Without this the music would stop with the screen.
+          plutil -extract UIBackgroundModes json -o - "$plist" | grep audio
+
+      # There is no iPhone here, so the simulator stands in: does it open?
+      - name: Open it in a simulator
+        continue-on-error: true
+        timeout-minutes: 25
+        run: |
+          cargo tauri ios build --target aarch64-sim
+          app=$(find gen/apple/build -type d -name '*.app' -path '*sim*' | head -1)
+          phone=$(xcrun simctl list devices available | grep -m1 -oE 'iPhone[^(]*\([0-9A-F-]{36}\)' | grep -oE '[0-9A-F-]{36}')
+          xcrun simctl boot "$phone"
+          xcrun simctl bootstatus "$phone"
+          xcrun simctl install "$phone" "$app"
+          xcrun simctl launch "$phone" dev.kaiser.player
+          sleep 45
+          xcrun simctl io "$phone" screenshot "$GITHUB_WORKSPACE/screen.png"
+
+      - uses: actions/upload-artifact@v5
+        if: always()
+        with:
+          name: ios
+          path: |
+            out/
+            screen.png
+
+      - name: Add to the release
+        if: github.ref_type == 'tag'
+        working-directory: .
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release upload "$GITHUB_REF_NAME" out/* --clobber

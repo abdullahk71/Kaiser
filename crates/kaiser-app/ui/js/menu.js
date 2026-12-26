@@ -254,6 +254,35 @@ document.addEventListener("contextmenu", (event) => {
   open(row, keyboard ? box.left + 40 : event.clientX, keyboard ? box.bottom : event.clientY);
 });
 
+// iOS does not turn a long press into "contextmenu", as Android does.
+if (/iPhone|iPad/.test(navigator.userAgent)) {
+  let timer = 0;
+  let held = false;
+  let start;
+  const cancel = () => clearTimeout(timer);
+  document.addEventListener("touchstart", (event) => {
+    cancel();
+    held = false;
+    if (event.touches.length !== 1) return;
+    const [{ clientX, clientY, target }] = event.touches;
+    start = { clientX, clientY };
+    timer = setTimeout(() => {
+      held = true;
+      const press = { bubbles: true, cancelable: true, clientX, clientY };
+      target.dispatchEvent(new MouseEvent("contextmenu", press));
+    }, 500);
+  }, { passive: true });
+  document.addEventListener("touchmove", ({ touches: [{ clientX, clientY }] }) => {
+    if (Math.hypot(clientX - start.clientX, clientY - start.clientY) > 10) cancel();
+  }, { passive: true });
+  // The finger lifting after a long press is not a tap on what is under it.
+  document.addEventListener("touchend", (event) => {
+    cancel();
+    if (held) event.preventDefault();
+  });
+  document.addEventListener("touchcancel", cancel);
+}
+
 document.addEventListener("pointerdown", (event) => {
   if (menu && !menu.contains(event.target)) close();
 }, true);

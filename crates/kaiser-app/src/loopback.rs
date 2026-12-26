@@ -10,8 +10,17 @@ use tokio::net::{TcpListener, TcpStream};
 #[cfg(target_os = "android")]
 pub use crate::android::browse;
 
+/// Signing in needs the app to stay listening while the browser is in front,
+/// which iOS does not allow.
+#[cfg(target_os = "ios")]
+pub fn browse(_url: &str) -> std::io::Result<()> {
+    Err(std::io::Error::other(
+        "signing in to an account is not possible on iPhone yet",
+    ))
+}
+
 /// Hands an address to the system's web browser.
-#[cfg(not(target_os = "android"))]
+#[cfg(not(any(target_os = "android", target_os = "ios")))]
 pub fn browse(url: &str) -> std::io::Result<()> {
     // Not through a shell, which would read the `&`s of the address.
     #[cfg(windows)]
