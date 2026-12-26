@@ -1,6 +1,7 @@
-//! What iOS has to be told: that this app plays music. Otherwise its sound is
-//! silenced by the ring switch and stops when the screen goes off. The other
-//! half of this is `Info.ios.plist`, which asks to play in the background.
+//! What iOS has to be told. That this app plays music, or its sound is silenced
+//! by the ring switch and stops when the screen goes off; the other half of this
+//! is `Info.ios.plist`, which asks to play in the background. And that the page
+//! looks after the notch itself.
 
 use objc2::msg_send;
 use objc2::runtime::{AnyClass, AnyObject};
@@ -27,5 +28,24 @@ pub fn play_as_music() {
     };
     if !done {
         eprintln!("could not set up the sound for music");
+    }
+}
+
+/// The page keeps clear of the notch and the bar at the bottom by itself. If the
+/// system shrinks it to fit between them as well, a blank strip is left.
+pub fn fill_the_screen(window: &tauri::WebviewWindow) {
+    // `UIScrollViewContentInsetAdjustmentNever`
+    const NEVER: isize = 2;
+    let done = window.with_webview(|webview| {
+        let view: *mut AnyObject = webview.inner().cast();
+        // SAFETY: `inner` is the `WKWebView`, which has a `UIScrollView`, and
+        // this is run on the main thread.
+        unsafe {
+            let scroll: *mut AnyObject = msg_send![view, scrollView];
+            let _: () = msg_send![scroll, setContentInsetAdjustmentBehavior: NEVER];
+        }
+    });
+    if let Err(error) = done {
+        eprintln!("could not fill the screen: {error}");
     }
 }

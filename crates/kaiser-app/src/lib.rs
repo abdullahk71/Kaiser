@@ -96,7 +96,12 @@ pub fn run() {
             #[cfg(target_os = "android")]
             android::remember(app.handle(), &directory);
             #[cfg(target_os = "ios")]
-            ios::play_as_music();
+            {
+                ios::play_as_music();
+                if let Some(window) = app.get_webview_window("main") {
+                    ios::fill_the_screen(&window);
+                }
+            }
             let vault = Arc::new(vault::Vault::new(directory.clone()));
             app.manage(spotify::Spotify::new(vault.clone()));
             app.manage(google::Google::new(vault.clone()));
