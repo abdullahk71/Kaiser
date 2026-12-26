@@ -53,7 +53,7 @@ Some things differ between platforms:
 - The custom title bar and the choice of output device are Windows only.
 - On Android, if the app is swiped away from recent apps, a background service
   carries on with the queue. The equalizer, crossfade and autoplay do not apply
-  while it does, and this has so far been checked only with downloaded songs.
+  while it does.
 - Some phone makers stop background apps to save battery. Set Kaiser to
   unrestricted in the phone's battery settings if music stops.
 - On Linux, audio needs the GStreamer "good" and "libav" plugins. The `.deb`

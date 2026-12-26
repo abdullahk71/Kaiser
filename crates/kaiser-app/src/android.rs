@@ -11,7 +11,8 @@ use std::path::{Path, PathBuf};
 use std::sync::OnceLock;
 
 use jni::errors::ThrowRuntimeExAndDefault;
-use jni::objects::{JObject, JString};
+use jni::objects::{JByteArray, JObject, JString};
+use jni::sys::jlong;
 use jni::{Env, EnvUnowned};
 use kaiser_api::Client;
 use kaiser_api::offline::Offline;
@@ -79,21 +80,21 @@ pub extern "system" fn Java_dev_kaiser_player_MainActivity_dataDirectory<'local>
         .resolve::<ThrowRuntimeExAndDefault>()
 }
 
-/// `MainActivity.knownAddress`: the address of a song the app has already looked
-/// up, or nothing. It asks nobody, so the main thread may call it.
+/// `MainActivity.knownStream`: what the app has already looked up about where a
+/// song is, as JSON, or nothing. It asks nobody, so the main thread may call it.
 #[unsafe(no_mangle)]
-pub extern "system" fn Java_dev_kaiser_player_MainActivity_knownAddress<'local>(
+pub extern "system" fn Java_dev_kaiser_player_MainActivity_knownStream<'local>(
     mut env: EnvUnowned<'local>,
     _activity: JObject<'local>,
     video_id: JString<'local>,
 ) -> JString<'local> {
     env.with_env(|env| {
         let video_id = video_id.try_to_string(env)?;
-        let address = APP
+        let stream = APP
             .get()
             .and_then(|app| app.state::<Client>().known_stream(&video_id))
-            .map(|stream| stream.url);
-        env.new_string(address.unwrap_or_default())
+            .and_then(|stream| serde_json::to_string(&stream).ok());
+        env.new_string(stream.unwrap_or_default())
     })
     .resolve::<ThrowRuntimeExAndDefault>()
 }
@@ -124,7 +125,29 @@ pub extern "system" fn Java_dev_kaiser_player_CarryOnService_nativeStart<'local>
     .resolve::<ThrowRuntimeExAndDefault>();
 }
 
-/// The file of a song that is on the device, or else its address.
+/// `CarryOnService.nativeKeep`: what `knownStream` gave the app's process.
+#[unsafe(no_mangle)]
+pub extern "system" fn Java_dev_kaiser_player_CarryOnService_nativeKeep<'local>(
+    mut env: EnvUnowned<'local>,
+    _service: JObject<'local>,
+    video_id: JString<'local>,
+    stream: JString<'local>,
+) {
+    env.with_env(|env| -> jni::errors::Result<()> {
+        let video_id = video_id.try_to_string(env)?;
+        let stream = stream.try_to_string(env)?;
+        if let Some(carried) = CARRIED.get()
+            && let Ok(stream) = serde_json::from_str(&stream)
+        {
+            carried.client.keep_stream(&video_id, stream);
+        }
+        Ok(())
+    })
+    .resolve::<ThrowRuntimeExAndDefault>();
+}
+
+/// The file of a song that is on the device, or nothing for one to be streamed,
+/// once it is known where from.
 fn source(video_id: &str) -> Result<String, String> {
     let carried = CARRIED.get().ok_or("the player was not set up")?;
     // Read anew each time: the app may have downloaded more since.
@@ -132,12 +155,13 @@ fn source(video_id: &str) -> Result<String, String> {
         return Ok(path.to_string_lossy().into_owned());
     }
     tauri::async_runtime::block_on(carried.client.stream(video_id))
-        .map(|stream| stream.url)
+        .map(|_| String::new())
         .map_err(|error| error.to_string())
 }
 
-/// `CarryOnService.nativeSource`: where a song is, or `!` and why it cannot be
-/// had. It waits on the network, so it is called off the main thread.
+/// `CarryOnService.nativeSource`: the file of a song, nothing if it is to be
+/// streamed, or `!` and why it cannot be had. It waits on the network, so it is
+/// called off the main thread.
 #[unsafe(no_mangle)]
 pub extern "system" fn Java_dev_kaiser_player_CarryOnService_nativeSource<'local>(
     mut env: EnvUnowned<'local>,
@@ -147,6 +171,33 @@ pub extern "system" fn Java_dev_kaiser_player_CarryOnService_nativeSource<'local
     env.with_env(|env| {
         let video_id = video_id.try_to_string(env)?;
         env.new_string(source(&video_id).unwrap_or_else(|error| format!("!{error}")))
+    })
+    .resolve::<ThrowRuntimeExAndDefault>()
+}
+
+/// The length of the whole file in eight bytes, then up to `length` bytes of it
+/// from `start`.
+fn piece(video_id: &str, start: u64, length: u64) -> Option<Vec<u8>> {
+    let client = &CARRIED.get()?.client;
+    let chunk = tauri::async_runtime::block_on(client.audio(video_id, start, length)).ok()?;
+    (chunk.start == start).then(|| [&chunk.total.to_be_bytes()[..], &chunk.bytes].concat())
+}
+
+/// `CarryOnService.nativePiece`: part of a streamed song, as `piece` lays it out,
+/// or nothing at all. Android's player would read the whole file in one request,
+/// which YouTube slows to a crawl, so it is fed pieces, as downloads are.
+#[unsafe(no_mangle)]
+pub extern "system" fn Java_dev_kaiser_player_CarryOnService_nativePiece<'local>(
+    mut env: EnvUnowned<'local>,
+    _service: JObject<'local>,
+    video_id: JString<'local>,
+    start: jlong,
+    length: jlong,
+) -> JByteArray<'local> {
+    env.with_env(|env| {
+        let video_id = video_id.try_to_string(env)?;
+        let bytes = piece(&video_id, start as u64, length as u64);
+        env.byte_array_from_slice(&bytes.unwrap_or_default())
     })
     .resolve::<ThrowRuntimeExAndDefault>()
 }

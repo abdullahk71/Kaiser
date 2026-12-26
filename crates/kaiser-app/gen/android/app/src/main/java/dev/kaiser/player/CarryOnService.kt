@@ -68,7 +68,9 @@ class CarryOnService : MediaService() {
   }
 
   private external fun nativeStart(context: Context, directory: String)
+  private external fun nativeKeep(videoId: String, stream: String)
   private external fun nativeSource(videoId: String): String
+  private external fun nativePiece(videoId: String, start: Long, length: Long): ByteArray
   private external fun nativeForget(videoId: String)
 
   override val notificationId = 2
@@ -77,6 +79,7 @@ class CarryOnService : MediaService() {
   private var index = 0
   private var repeat = "off"
   private var player: MediaPlayer? = null
+  private var pieces: Pieces? = null // what the player reads a streamed song from
   private var wanted = false
   private var ready = false
   private var from = 0L
@@ -115,8 +118,7 @@ class CarryOnService : MediaService() {
   override fun onDestroy() {
     request++
     main.removeCallbacks(keep)
-    player?.release()
-    player = null
+    drop()
     @Suppress("DEPRECATION")
     audio.abandonAudioFocus(focus)
     Playback.now = null
@@ -174,18 +176,18 @@ class CarryOnService : MediaService() {
     index = at
     from = start
     ready = false
-    player?.release()
-    player = null
+    drop()
     val number = ++request
     val videoId = id(at)
-    // An address the app handed over is used once; if it fails, ask afresh.
+    // What the app had looked up is used once; if it fails, ask afresh.
     val entry = songs.getJSONObject(at)
-    val handed = entry.optString("url")
-    entry.remove("url")
+    val handed = entry.optString("stream")
+    entry.remove("stream")
     Log.i("Kaiser", "carrying on with $videoId from ${start / 1000} s")
     tell()
     thread {
-      val source = handed.ifEmpty { nativeSource(videoId) }
+      if (handed.isNotEmpty()) nativeKeep(videoId, handed)
+      val source = nativeSource(videoId)
       main.post { if (number == request) open(source) }
     }
   }
@@ -223,7 +225,13 @@ class CarryOnService : MediaService() {
       true
     }
     try {
-      next.setDataSource(source)
+      if (source.isNotEmpty()) next.setDataSource(source)
+      else {
+        val videoId = id(index)
+        val streamed = Pieces { start, length -> nativePiece(videoId, start, length) }
+        pieces = streamed
+        next.setDataSource(streamed)
+      }
       next.prepareAsync()
     } catch (error: Exception) {
       Log.w("Kaiser", "Could not open the song", error)
@@ -248,9 +256,16 @@ class CarryOnService : MediaService() {
     failures = 0
     retried = false
     wanted = false
+    drop()
+    tell()
+  }
+
+  private fun drop() {
+    // First, so that a read it is waiting on does not hold up the release.
+    pieces?.close()
+    pieces = null
     player?.release()
     player = null
-    tell()
   }
 
   private fun begin() {

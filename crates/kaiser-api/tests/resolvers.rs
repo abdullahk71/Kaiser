@@ -88,3 +88,16 @@ async fn expired_urls_and_failures_are_looked_up_again() {
         .await;
     assert!(retried.is_ok());
 }
+
+#[tokio::test]
+async fn a_stream_found_elsewhere_is_not_asked_for_again() {
+    let resolver = Arc::new(Fake::default());
+    let client = Client::new().unwrap().with_resolver(resolver.clone());
+    client.keep_stream(ID, stream(None));
+    client.stream(ID).await.unwrap();
+    assert_eq!(resolver.calls.load(Ordering::SeqCst), 0);
+    // An expired one is no use.
+    client.keep_stream(ID, stream(Some(1)));
+    client.stream(ID).await.unwrap();
+    assert_eq!(resolver.calls.load(Ordering::SeqCst), 1);
+}

@@ -64,6 +64,12 @@ impl Client {
         self.streams.get(video_id)
     }
 
+    /// Remembers a URL found by another process of the same app, so that it is
+    /// not asked for again. One that has expired is looked up anew.
+    pub fn keep_stream(&self, video_id: &str, stream: Stream) {
+        self.streams.keep(video_id, stream);
+    }
+
     /// Part of a song's audio, for a player that cannot fetch the stream URL
     /// itself. A URL that has stopped working is replaced once.
     pub async fn audio(&self, video_id: &str, start: u64, length: u64) -> Result<Chunk> {

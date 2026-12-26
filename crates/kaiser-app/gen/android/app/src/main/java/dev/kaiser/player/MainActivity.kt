@@ -39,8 +39,8 @@ class MainActivity : TauriActivity() {
   /** Where the app keeps its files. */
   private external fun dataDirectory(): String
 
-  /** The address of a song already looked up, or "". */
-  private external fun knownAddress(videoId: String): String
+  /** Where a song already looked up is, as JSON, or "". */
+  private external fun knownStream(videoId: String): String
 
   override fun onCreate(savedInstanceState: Bundle?) {
     // Before anything can ask the network for something.
@@ -98,8 +98,8 @@ class MainActivity : TauriActivity() {
     val current = queue.getInt("index")
     for (i in current until minOf(songs.length(), current + LOOKED_UP)) {
       val entry = songs.getJSONObject(i)
-      val address = knownAddress(entry.getJSONObject("song").getString("video_id"))
-      if (address.isNotEmpty()) entry.put("url", address)
+      val stream = knownStream(entry.getJSONObject("song").getString("video_id"))
+      if (stream.isNotEmpty()) entry.put("stream", stream)
     }
     CarryOnService.start(applicationContext, queue.toString(), Playback.position(), dataDirectory())
   }

@@ -60,6 +60,14 @@ impl StreamCache {
         stream.filter(|stream| usable(stream)).cloned()
     }
 
+    /// One found elsewhere. It replaces what was there.
+    pub fn keep(&self, video_id: &str, stream: Stream) {
+        self.cells
+            .lock()
+            .expect("lock is never poisoned")
+            .insert(video_id.to_owned(), Arc::new(OnceCell::from(stream)));
+    }
+
     /// Call after a URL failed to play.
     pub fn forget(&self, video_id: &str) {
         self.cells
