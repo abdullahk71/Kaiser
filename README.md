@@ -14,7 +14,7 @@ Get the latest build from the [Releases](https://github.com/abdullahk71/Kaiser/r
 |---|---|---|
 | Windows 10 and 11 | `Kaiser-<version>-Windows-x64.exe` | Portable, nothing to install |
 | Android 7 and newer | `Kaiser-<version>-Android.apk` | 64-bit phones |
-| iPhone | `Kaiser-<version>-iOS.ipa` | Unsigned, see [Installing on iPhone](#installing-on-iphone) |
+| iPhone, iOS 15 and newer | `Kaiser-<version>-iOS.ipa` | Unsigned, see [Installing on iPhone](#installing-on-iphone) |
 | Linux (x86_64) | `Kaiser-<version>-Linux-x86_64.AppImage` or `-Linux-amd64.deb` | Built on Ubuntu 22.04 |
 
 The Windows file is not signed, so Windows may warn before running it: choose
@@ -26,7 +26,7 @@ The `.ipa` is unsigned and is not on the App Store, so it is signed as it is
 installed (sideloading). Pick the way that fits your phone. **Settings → General
 → About → iOS Version** shows what it runs.
 
-### TrollStore (iOS 14.0 to 16.6.1, 16.7 RC and 17.0 only)
+### TrollStore (iOS 15.0 to 16.6.1, 16.7 RC and 17.0 only)
 
 Installs once and does not expire.
 
@@ -35,7 +35,7 @@ Installs once and does not expire.
 2. Download the `.ipa` on the iPhone, tap **Share**, and choose **TrollStore**.
 3. Tap **Install**.
 
-### Sideloadly (any version, from a Windows PC or Mac)
+### Sideloadly (iOS 15 and newer, from a Windows PC or Mac)
 
 A free Apple ID is enough. Using a spare one is wise, as you type its password
 into a third-party program.
