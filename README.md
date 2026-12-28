@@ -85,9 +85,9 @@ change anything in a YouTube account.
 | Platform | State |
 |---|---|
 | Windows | The main platform, tested by hand |
-| Android | Tested in an emulator (Android 9), not yet on a physical phone |
-| Linux | Built and started automatically on GitHub, not yet tested by hand |
-| iPhone | Built and opened in a simulator on GitHub, not yet on a physical iPhone |
+| Android | Tested by hand |
+| Linux | Tested by hand |
+| iPhone and iPad | Tested by hand |
 
 Some things differ between platforms:
 
