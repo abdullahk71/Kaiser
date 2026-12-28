@@ -1,6 +1,6 @@
 # Kaiser
 
-An unofficial YouTube Music player for Windows, Android, iPhone and Linux, written in Rust.
+An unofficial YouTube Music player for Windows, Android, iPhone and Linux, written in Rust
 
 Kaiser works without an account. It talks to YouTube directly, so no other
 program is needed to play music. It is not affiliated with or supported by
