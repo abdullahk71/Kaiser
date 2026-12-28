@@ -288,18 +288,6 @@ works, the client identity in `request/device.rs` is probably out of date.
 before committing it, as YouTube can add new fields. Do not save lyrics, which are
 copyrighted.
 
-## Making a release
-
-1. Raise `version` in `Cargo.toml` and `crates/kaiser-app/tauri.conf.json`.
-2. Build the Windows files (`cargo tauri build` in `crates/kaiser-app` makes the
-   installer and the program in it) and the Android file.
-3. Draft a release on GitHub with a new tag such as `v0.2.0`, attach those files
-   and publish it. The tag starts the Linux and iPhone builds, which add their
-   files to the same release.
-
-Android only installs an update signed with the same key as the app it replaces,
-so keep that key and a backup of it.
-
 ## Third-party libraries
 
 The API library uses reqwest, serde, serde_json, thiserror, sha1, sha2,
