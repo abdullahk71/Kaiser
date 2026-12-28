@@ -10,6 +10,16 @@ cookies*.txt
 
 # Builds to hand out.
 /dist
+*.apk
+*.aab
+*.ipa
+
+# Signing keys and their passwords. Whoever has these can publish updates.
+*.jks
+*.keystore
+*password*.txt
+keystore.properties
+key.properties
 
 # Copies kept from before big removals.
 /backup
